@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Grillo juvenil">
+  <defs>
+    <g id="s" fill="#B5763F">
+      <ellipse cx="92" cy="122" rx="44" ry="21"/>
+      <ellipse cx="136" cy="112" rx="20" ry="19"/>
+      <circle cx="160" cy="104" r="19"/>
+    </g>
+    <g id="patas" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M128 128 L132 146 L142 152"/>
+      <path d="M112 136 L110 152 L118 158"/>
+    </g>
+  </defs>
+  <ellipse cx="100" cy="162" rx="80" ry="7" fill="#2A1810" opacity=".1"/>
+  <!-- antenas largas -->
+  <g fill="none" stroke="#2A1810" stroke-width="3.5" stroke-linecap="round">
+    <path d="M166 88 C150 50 110 30 62 30"/>
+    <path d="M172 90 C166 56 140 36 104 24"/>
+  </g>
+  <use href="#patas" stroke="#2A1810" stroke-width="11"/>
+  <use href="#patas" stroke="#8A5A3B" stroke-width="5"/>
+  <!-- cercos -->
+  <g fill="none" stroke="#2A1810" stroke-width="4" stroke-linecap="round"><path d="M50 120 L28 112"/><path d="M50 126 L28 130"/></g>
+  <use href="#s" stroke="#2A1810" stroke-width="10" stroke-linejoin="round"/>
+  <use href="#s"/>
+  <!-- alas -->
+  <path d="M124 104 C100 100 70 104 52 118 C70 126 100 126 124 120 Z" fill="#6B3F26" stroke="#2A1810" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="none" stroke="#9A6A45" stroke-width="2.4" stroke-linecap="round"><path d="M118 110 C96 108 76 112 62 118"/></g>
+  <!-- pata saltadora -->
+  <path d="M104 130 C82 140 64 128 58 104 C56 94 66 90 74 98 C84 110 96 118 112 120 Z" fill="#C98A4B" stroke="#2A1810" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M62 100 L44 148 L54 152" fill="none" stroke="#2A1810" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 100 L44 148 L54 152" fill="none" stroke="#8A5A3B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#2A1810" stroke-width="2.6" stroke-linecap="round"><path d="M70 112 l6 -4"/><path d="M80 118 l6 -4"/><path d="M90 122 l6 -4"/></g>
+  <!-- cara -->
+  <circle cx="164" cy="98" r="8" fill="#2A1810"/>
+  <circle cx="167" cy="95" r="3" fill="#FFF7EC"/>
+  <path d="M168 114 Q174 116 177 110" fill="none" stroke="#2A1810" stroke-width="3.2" stroke-linecap="round"/>
+  <ellipse cx="158" cy="112" rx="5" ry="3" fill="#FF8FA3" opacity=".9"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Mantis">
+  <defs>
+    <g id="patas" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M94 128 L64 140 L52 174"/>
+      <path d="M106 128 L136 140 L148 174"/>
+      <path d="M96 140 L72 166 L66 196"/>
+      <path d="M104 140 L128 166 L134 196"/>
+    </g>
+    <g id="brazos" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M95 84 C78 94 72 112 78 124 C84 134 96 128 96 116"/>
+      <path d="M105 84 C122 94 128 112 122 124 C116 134 104 128 104 116"/>
+    </g>
+    <g id="s" fill="#7BC950">
+      <path d="M92 76 Q100 68 108 76 L111 132 Q100 138 89 132 Z"/>
+      <path d="M58 44 Q100 26 142 44 Q132 72 100 88 Q68 72 58 44 Z"/>
+    </g>
+  </defs>
+  <ellipse cx="100" cy="194" rx="60" ry="6" fill="#2A1810" opacity=".1"/>
+  <!-- alas y abdomen -->
+  <path d="M100 104 C136 118 138 168 104 192 C101 194 99 194 96 192 C62 168 64 118 100 104 Z" fill="#A8E07A" stroke="#2A1810" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M100 112 V186 M100 132 L84 146 M100 132 L116 146 M100 152 L86 166 M100 152 L114 166" fill="none" stroke="#5FAE3A" stroke-width="3" stroke-linecap="round"/>
+  <use href="#patas" stroke="#2A1810" stroke-width="9"/>
+  <use href="#patas" stroke="#7BC950" stroke-width="3.5"/>
+  <!-- antenas -->
+  <path d="M92 38 C84 22 72 12 60 6" fill="none" stroke="#2A1810" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M108 38 C116 22 128 12 140 6" fill="none" stroke="#2A1810" stroke-width="3.5" stroke-linecap="round"/>
+  <use href="#s" stroke="#2A1810" stroke-width="10" stroke-linejoin="round"/>
+  <use href="#s"/>
+  <!-- brazos rezando -->
+  <use href="#brazos" stroke="#2A1810" stroke-width="15"/>
+  <use href="#brazos" stroke="#7BC950" stroke-width="8"/>
+  <g stroke="#2A1810" stroke-width="3" stroke-linecap="round">
+    <path d="M80 104 l-6 2"/><path d="M78 114 l-6 1"/><path d="M120 104 l6 2"/><path d="M122 114 l6 1"/>
+  </g>
+  <!-- ojos -->
+  <ellipse cx="68" cy="47" rx="16" ry="18" fill="#C8F0A0" stroke="#2A1810" stroke-width="4.5"/>
+  <ellipse cx="132" cy="47" rx="16" ry="18" fill="#C8F0A0" stroke="#2A1810" stroke-width="4.5"/>
+  <circle cx="71" cy="51" r="5.5" fill="#2A1810"/>
+  <circle cx="129" cy="51" r="5.5" fill="#2A1810"/>
+  <circle cx="73" cy="49" r="1.8" fill="#FFF7EC"/>
+  <circle cx="131" cy="49" r="1.8" fill="#FFF7EC"/>
+  <!-- tres ojitos simples -->
+  <g fill="#3E8A26"><circle cx="100" cy="42" r="2.6"/><circle cx="94" cy="48" r="2.2"/><circle cx="106" cy="48" r="2.2"/></g>
+  <path d="M93 68 Q100 74 107 68" fill="none" stroke="#2A1810" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="82" cy="64" rx="6" ry="3.4" fill="#FF8FA3" opacity=".85"/>
+  <ellipse cx="118" cy="64" rx="6" ry="3.4" fill="#FF8FA3" opacity=".85"/>
+</svg>

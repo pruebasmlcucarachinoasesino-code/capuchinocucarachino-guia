@@ -1,0 +1,156 @@
+# CAPUCHINOCUCARACHINO · Guía de cuidados
+
+> *Antojitos vivos para tu mascota.*
+
+Guía web de cuidados para los clientes de CAPUCHINOCUCARACHINO. El cliente escanea un QR y llega a una página hecha para celular con:
+
+- **10 guías de mascotas** que comen mosca de la fruta: rana dardo, tritón, araña saltarina, tarántula, amblipígido, mantis, camaleón, gecko diurno, anolis y pez betta.
+- **2 guías de las moscas** que vendemos: *Drosophila melanogaster* y *Drosophila funebris* (cómo cuidar el vaso y cómo servirlas).
+- Una comparación entre las dos moscas, los productos para su hogar y un teléfono para dudas o quejas.
+
+Para comprar, cada botón lleva a la publicación que corresponde en Mercado Libre. La página **no** toma pedidos ni guarda datos de los clientes.
+
+**Página publicada:** https://capuchinocucarachino.netlify.app/
+
+---
+
+## Cómo está armado
+
+La página es un solo archivo HTML (`sitio/index.html`) que **se genera** a partir de los archivos de `fuente/`. Nunca se edita `sitio/` a mano: se cambia la fuente y se vuelve a construir.
+
+```
+Guia_Web/
+├── fuente/                    ← lo que se edita
+│   ├── contenido.json         ← TODOS los textos, datos, teléfonos y enlaces de Mercado Libre
+│   ├── plantilla.html         ← estructura de la página
+│   ├── estilos.css            ← diseño (colores, letras, tamaños)
+│   ├── app.js                 ← lo que hace la página (menús, fichas, filtros)
+│   ├── manual_plantilla.html  ← plantilla de la hoja de marca
+│   ├── ilustraciones/         ← un dibujo .svg por mascota y por antojito
+│   ├── marca/isotipo.svg      ← el logo (taza con Capu)
+│   └── videos/                ← videos originales (por ahora, el de la araña saltarina)
+├── herramientas/
+│   ├── construir.py           ← arma sitio/, docs/ y marca/
+│   ├── generar_qr.py          ← arma los QR de qr/
+│   └── md_a_word.py           ← convierte docs/Contenido_guia.md a Word
+├── sitio/                     ← lo que publica Netlify (generado, no editar)
+├── docs/Contenido_guia.md     ← todos los textos en un solo documento, para revisar (generado)
+├── marca/Manual_de_marca.html ← hoja de marca: logo, colores, letras e ilustraciones (generado)
+├── qr/                        ← QR para imprimir (generado)
+├── netlify.toml               ← le dice a Netlify que publique sitio/
+└── requirements.txt           ← librerías de Python que se necesitan
+```
+
+Las claves de `contenido.json` que empiezan con `_` (por ejemplo `_origen` o `_nota`) son internas: el script las quita y **no** se publican.
+
+---
+
+## Preparar la computadora (una sola vez)
+
+Se necesita **Python 3.10 o más nuevo**. Después, desde la carpeta del repositorio:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+---
+
+## El día a día
+
+### 1. Cambiar un texto, un dato o un enlace
+
+Todo está en `fuente/contenido.json`. Algunos ejemplos:
+
+| Quiero cambiar… | Dónde está en `contenido.json` |
+|---|---|
+| Teléfonos | `config.telefonos` |
+| Enlaces de Mercado Libre | `config.mercadoLibre` (uno por producto y `tienda`) |
+| Ficha, menú, casa o dato curioso de una mascota | `mascotas` → la mascota por su `id` |
+| Guía de una mosca | `guiasMoscas` |
+| Tabla melanogaster vs. funebris | `antojitos.comparacion` |
+| Productos de "Arma su hogar" | `productos.lista` |
+| Aviso del veterinario y avisos del pie | `avisoCuidados` y `avisos` |
+
+### 2. Construir
+
+```powershell
+python herramientas/construir.py
+```
+
+Esto arma `sitio/index.html`, prepara el video, actualiza `marca/Manual_de_marca.html` y escribe `docs/Contenido_guia.md` con su versión en Word (`.docx`). Si no se necesita el Word, agrega `--sin-word`.
+
+### 3. Revisar
+
+Abre `sitio/index.html` con doble clic. La vista local no carga el video ni las letras de internet, pero todo lo demás se ve igual que en línea.
+
+### 4. Publicar
+
+- **Si Netlify está conectado a este repositorio** (recomendado): guarda los cambios en GitHub (commit y push) y Netlify publica solo en un par de minutos.
+- **Si no:** en Netlify, entra al proyecto `capuchinocucarachino` → **Deploys** y arrastra la carpeta `sitio`.
+
+La dirección no cambia, así que **el QR impreso sigue sirviendo**.
+
+---
+
+## Agregar algo nuevo
+
+### Una mascota
+
+1. Dibuja su ilustración en `fuente/ilustraciones/<id>.svg` (viewBox `0 0 200 200`, contorno `#2A1810`, el mismo estilo que las demás).
+2. Copia una mascota en `contenido.json` → `mascotas`, cámbiale el `id` (el mismo nombre que el `.svg`) y llena sus datos.
+3. En `antojitos` de esa mascota indica qué le das: `melanogaster`, `funebris` o `grillo`.
+4. Construye. La mascota aparece en la lista, en los filtros y en "¿Para quién es?" de cada mosca.
+
+### Un producto (por ejemplo, las hojas de almendro cuando estén publicadas)
+
+1. Agrega su enlace en `config.mercadoLibre` con un `id` corto (por ejemplo `"hojas-almendro"`).
+2. Agrégalo en `productos.lista` con ese mismo `id`.
+3. Agrega su ícono en `PROD_ICO` dentro de `fuente/app.js`.
+4. Si quieres sugerirlo en alguna mascota, pon el `id` en su lista `productos`.
+
+### Un video
+
+Pon el archivo en `fuente/videos/` y agrega a la mascota un bloque `video` con `archivo`, `poster`, `titulo` y `_origen` (copia el de la araña saltarina). `construir.py` lo copia a `sitio/videos/` con inicio rápido y saca su portada.
+
+### Otra dirección o un QR nuevo
+
+```powershell
+python herramientas/generar_qr.py https://nueva-direccion.netlify.app/
+```
+
+Cada guía también tiene su propia dirección, por ejemplo `…/#/rana-dardo` o `…/#/mosca-melanogaster`, por si quieres un QR distinto en cada etiqueta.
+
+---
+
+## La marca, en corto
+
+| Color | Código | Uso |
+|---|---|---|
+| Espresso | `#2A1810` | Textos y contornos |
+| Capuchino | `#C98A4B` | Color de marca |
+| Espuma | `#FFF7EC` | Fondo |
+| Antojito | `#FF6B3D` | Botones de compra |
+| Hoja | `#1F7A45` | Botón de llamar |
+| Miel | `#FFC53D` | Etiquetas y detalles |
+
+Letras: **Fredoka** (títulos) y **Nunito** (textos), las dos de Google Fonts. Todo el detalle está en `marca/Manual_de_marca.html`.
+
+---
+
+## Reglas del contenido
+
+- **Solo guías por especie:** nada de pedidos por WhatsApp ni recordatorios de compra.
+- **Comprar = Mercado Libre:** cada botón lleva a su publicación.
+- **El teléfono es solo para dudas o quejas.** Solo vendemos en línea.
+- **Cada ficha de mascota debe decir** que son cuidados básicos y generales y que siempre se recomienda acudir a un veterinario de animales exóticos.
+- **No se inventan datos del negocio.** Lo que no se sabe se pregunta antes de publicarlo.
+
+---
+
+## Detalles técnicos
+
+- Sin frameworks ni dependencias en la página: HTML, CSS y JavaScript simples, todo dentro de `index.html`. Las ilustraciones van como SVG adentro del mismo archivo.
+- Navegación por `#/<id>`: cada guía tiene su propio enlace y funciona el botón de "atrás".
+- La única cosa que guarda el navegador del cliente es cuál es "su mascota" (estrella), en `localStorage`.
+- Es accesible: tiene textos alternativos, foco visible y respeta "reducir movimiento".
+- El video lleva `preload="none"`: solo se descarga si el cliente le da play.

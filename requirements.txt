@@ -1,0 +1,7 @@
+# Para armar la guía (herramientas/construir.py)
+python-docx>=1.1     # genera docs/Contenido_guia.docx
+imageio-ffmpeg>=0.5  # prepara el video (inicio rápido) y su portada; opcional
+
+# Para el QR (herramientas/generar_qr.py)
+qrcode>=7.4
+pillow>=10.0

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CAPUCHINOCUCARACHINO · Guía de cuidados para tu mascota</title>
+<meta name="description" content="Cómo cuidar y alimentar a tu rana dardo, araña saltarina, mantis, camaleón, betta y más, y cómo cuidar tus moscas melanogaster y funebris. Antojitos vivos para tu mascota.">
+<meta name="theme-color" content="#FFF7EC">
+<meta property="og:title" content="CAPUCHINOCUCARACHINO · Guía de cuidados">
+<meta property="og:description" content="Antojitos vivos para tu mascota. Cuidados, comida y datos curiosos de 10 mascotas y de nuestras moscas.">
+<link rel="icon" type="image/svg+xml" href="{{FAVICON}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+{{ESTILOS}}
+</style>
+</head>
+<body>
+<a class="saltar" href="#mascotas">Saltar a las mascotas</a>
+
+<header class="barra">
+  <a class="marca" href="#inicio" aria-label="CAPUCHINOCUCARACHINO, ir al inicio">
+    <span class="marca__iso" aria-hidden="true">{{ISOTIPO}}</span>
+    <span class="marca__nombre"><span>CAPUCHINO</span><span>CUCARACHINO</span></span>
+  </a>
+  <a class="btn btn--antojito btn--chico" href="#antojitos">Comprar antojitos</a>
+</header>
+
+<main id="vista-inicio">
+  <section class="hero" id="inicio">
+    <div class="contenedor hero__grid">
+      <div>
+        <span class="hero__etiqueta" id="hero-etiqueta"></span>
+        <h1 id="hero-titulo"></h1>
+        <p class="hero__sub" id="hero-sub"></p>
+        <p class="hero__saludo" id="hero-saludo" hidden></p>
+        <div class="hero__acciones">
+          <a class="btn btn--antojito" href="#mascotas" id="hero-boton"></a>
+          <a class="btn" href="#antojitos" id="hero-boton2"></a>
+        </div>
+      </div>
+      <div class="hero__lado">
+        <div class="hero__arte" id="hero-arte">
+          <div class="hero__circulo"></div>
+          <div class="hero__taza" aria-hidden="true">{{ISOTIPO}}</div>
+        </div>
+        <p class="hero__slogan" id="hero-slogan"></p>
+      </div>
+    </div>
+    <div class="caminante" aria-hidden="true">
+      <svg viewBox="0 0 30 22"><g stroke="#2A1810" stroke-width="1.6" stroke-linecap="round"><path d="M10 15 l-3 5 M15 16 v5 M20 15 l3 5"/></g><ellipse cx="10" cy="9" rx="6" ry="4" fill="#FFF7EC" stroke="#2A1810" stroke-width="1.6" opacity=".9"/><ellipse cx="15" cy="12" rx="9" ry="5.5" fill="#6B3F26" stroke="#2A1810" stroke-width="1.6"/><circle cx="24" cy="10" r="4.5" fill="#C9643B" stroke="#2A1810" stroke-width="1.6"/><circle cx="25.5" cy="9" r="1.4" fill="#FF3B30"/></svg>
+    </div>
+  </section>
+
+  <section class="seccion" id="mascotas">
+    <div class="contenedor">
+      <div class="seccion__cabeza aparece">
+        <h2>Elige a tu mascota</h2>
+        <p>Toca la tuya y te contamos todo: su casa, su menú y sus secretos.</p>
+      </div>
+      <div id="mi-mascota"></div>
+      <div class="filtros" role="toolbar" aria-label="Filtrar por tipo de animal" id="filtros"></div>
+      <div class="rejilla" id="rejilla"></div>
+      <div class="aviso-cuidados aparece" id="aviso-cuidados"></div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--leche" id="antojitos">
+    <div class="contenedor">
+      <div class="seccion__cabeza aparece">
+        <h2 id="antojitos-titulo"></h2>
+        <p id="antojitos-sub"></p>
+      </div>
+      <div id="antojitos-lista"></div>
+    </div>
+  </section>
+
+  <section class="seccion" id="hogar">
+    <div class="contenedor">
+      <div class="seccion__cabeza aparece">
+        <h2 id="hogar-titulo"></h2>
+        <p id="hogar-sub"></p>
+      </div>
+      <div class="productos" id="productos"></div>
+    </div>
+  </section>
+
+  <section class="seccion" id="contacto">
+    <div class="contenedor">
+      <div class="contacto aparece" id="contacto-caja"></div>
+    </div>
+  </section>
+</main>
+
+<main id="vista-detalle" class="detalle" hidden></main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie__marca">
+      <span class="marca__iso" aria-hidden="true">{{ISOTIPO}}</span>
+      <span class="marca__nombre"><span>CAPUCHINO</span><span>CUCARACHINO</span></span>
+    </div>
+    <p class="pie__slogan" id="pie-slogan"></p>
+    <div class="pie__redes" id="pie-redes"></div>
+    <div class="pie__avisos" id="pie-avisos"></div>
+    <p class="pie__copy">© <span id="anio"></span> CAPUCHINOCUCARACHINO</p>
+  </div>
+</footer>
+
+<a class="btn btn--antojito flotante" href="#antojitos" id="flotante">Resurtir antojitos</a>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>window.GUIA = {{DATOS}}; window.ILUS = {{ILUS}};</script>
+<script>
+{{SCRIPT}}
+</script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Araña saltarina">
+  <defs>
+    <g id="patas" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M72 118 Q48 98 38 114 Q32 126 36 146"/>
+      <path d="M70 126 Q40 114 26 136 Q20 148 22 164"/>
+      <path d="M72 134 Q44 138 36 160 Q32 170 34 182"/>
+      <path d="M78 140 Q60 152 58 176 Q57 184 60 190"/>
+      <path d="M128 118 Q152 98 162 114 Q168 126 164 146"/>
+      <path d="M130 126 Q160 114 174 136 Q180 148 178 164"/>
+      <path d="M128 134 Q156 138 164 160 Q168 170 166 182"/>
+      <path d="M122 140 Q140 152 142 176 Q143 184 140 190"/>
+    </g>
+    <g id="s" fill="#3B2B24">
+      <ellipse cx="100" cy="72" rx="44" ry="34"/>
+      <ellipse cx="100" cy="120" rx="54" ry="42"/>
+      <ellipse cx="70" cy="148" rx="10" ry="13"/>
+      <ellipse cx="130" cy="148" rx="10" ry="13"/>
+    </g>
+  </defs>
+  <ellipse cx="100" cy="190" rx="70" ry="7" fill="#2A1810" opacity=".1"/>
+  <use href="#patas" stroke="#2A1810" stroke-width="15"/>
+  <use href="#patas" stroke="#4A3830" stroke-width="8"/>
+  <use href="#patas" stroke="#FFF7EC" stroke-width="8" stroke-dasharray="3 16" opacity=".55"/>
+  <use href="#s" stroke="#2A1810" stroke-width="10" stroke-linejoin="round"/>
+  <use href="#s"/>
+  <!-- manchas blancas del abdomen -->
+  <g fill="#FFF7EC">
+    <circle cx="82" cy="60" r="6"/><circle cx="118" cy="60" r="6"/><circle cx="100" cy="50" r="5"/>
+  </g>
+  <!-- pelito -->
+  <g fill="none" stroke="#6B5348" stroke-width="3" stroke-linecap="round">
+    <path d="M70 92 l-3 -5"/><path d="M80 86 l-1 -6"/><path d="M120 86 l1 -6"/><path d="M130 92 l3 -5"/><path d="M100 84 v-6"/>
+  </g>
+  <!-- cejas -->
+  <path d="M64 98 Q80 88 96 97" fill="none" stroke="#FFC53D" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M104 97 Q120 88 136 98" fill="none" stroke="#FFC53D" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- ojos -->
+  <circle cx="82" cy="114" r="17" fill="#120A06" stroke="#2A1810" stroke-width="3"/>
+  <circle cx="118" cy="114" r="17" fill="#120A06" stroke="#2A1810" stroke-width="3"/>
+  <circle cx="88" cy="107" r="6" fill="#FFF7EC"/>
+  <circle cx="124" cy="107" r="6" fill="#FFF7EC"/>
+  <circle cx="77" cy="121" r="2.6" fill="#FFF7EC"/>
+  <circle cx="113" cy="121" r="2.6" fill="#FFF7EC"/>
+  <circle cx="56" cy="108" r="7" fill="#120A06"/>
+  <circle cx="144" cy="108" r="7" fill="#120A06"/>
+  <circle cx="58" cy="105.5" r="2.4" fill="#FFF7EC"/>
+  <circle cx="146" cy="105.5" r="2.4" fill="#FFF7EC"/>
+  <!-- quelíceros iridiscentes -->
+  <ellipse cx="91" cy="150" rx="9" ry="12" fill="#1FA8A0" stroke="#2A1810" stroke-width="4"/>
+  <ellipse cx="109" cy="150" rx="9" ry="12" fill="#1FA8A0" stroke="#2A1810" stroke-width="4"/>
+  <path d="M88 144 v8 M106 144 v8" stroke="#BFF3EC" stroke-width="3" stroke-linecap="round"/>
+  <!-- pedipalpos peluditos -->
+  <circle cx="70" cy="158" r="5" fill="#FFF7EC" stroke="#2A1810" stroke-width="3"/>
+  <circle cx="130" cy="158" r="5" fill="#FFF7EC" stroke="#2A1810" stroke-width="3"/>
+  <!-- cachetes -->
+  <ellipse cx="62" cy="132" rx="8" ry="4.5" fill="#FF8FA3" opacity=".8"/>
+  <ellipse cx="138" cy="132" rx="8" ry="4.5" fill="#FF8FA3" opacity=".8"/>
+</svg>

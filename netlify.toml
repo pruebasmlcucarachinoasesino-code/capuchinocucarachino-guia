@@ -1,0 +1,10 @@
+# Netlify publica la carpeta sitio/ tal cual (ya viene armada; no hay paso de construcción).
+[build]
+  publish = "sitio"
+  command = ""
+
+# Los videos y la portada cambian poco: que el navegador los guarde un día.
+[[headers]]
+  for = "/videos/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

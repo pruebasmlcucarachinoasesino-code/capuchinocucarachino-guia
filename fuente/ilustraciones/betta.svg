@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Pez betta">
+  <defs>
+    <linearGradient id="aleta" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#D7266B"/>
+      <stop offset="1" stop-color="#FF8FA3"/>
+    </linearGradient>
+    <g id="aletas">
+      <path d="M78 94 C52 56 14 56 8 86 C4 112 12 140 32 158 C50 172 72 140 82 114 Z"/>
+      <path d="M88 84 C84 56 108 38 134 48 C126 62 116 72 114 86 Z"/>
+      <path d="M90 116 C88 148 108 170 136 160 C130 146 126 132 130 118 Z"/>
+    </g>
+  </defs>
+  <!-- burbujas (nido de burbujas) -->
+  <g fill="#FFF7EC" stroke="#2A1810" stroke-width="3" opacity=".9">
+    <circle cx="176" cy="58" r="6"/><circle cx="186" cy="40" r="4.5"/><circle cx="170" cy="28" r="3.5"/>
+  </g>
+  <use href="#aletas" fill="url(#aleta)" stroke="#2A1810" stroke-width="10" stroke-linejoin="round"/>
+  <use href="#aletas" fill="url(#aleta)"/>
+  <!-- rayos de las aletas -->
+  <g fill="none" stroke="#FFF7EC" stroke-width="2.6" stroke-linecap="round" opacity=".7">
+    <path d="M70 102 C50 92 30 86 16 88"/><path d="M70 108 C50 112 32 124 22 140"/><path d="M74 114 C62 130 52 146 40 156"/>
+    <path d="M100 80 C102 66 110 56 122 52"/><path d="M104 122 C106 140 114 152 126 156"/>
+  </g>
+  <!-- cuerpo -->
+  <ellipse cx="120" cy="100" rx="48" ry="25" fill="#F2542D" stroke="#2A1810" stroke-width="5"/>
+  <g fill="none" stroke="#FF9F7A" stroke-width="2.6" stroke-linecap="round" opacity=".9">
+    <path d="M100 92 q5 5 0 10"/><path d="M112 90 q5 5 0 10"/><path d="M106 102 q5 5 0 10"/><path d="M118 102 q5 5 0 10"/><path d="M124 90 q5 5 0 10"/>
+  </g>
+  <path d="M144 86 Q138 100 144 114" fill="none" stroke="#B8341A" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- aletas ventrales -->
+  <path d="M126 122 C124 134 118 144 110 150" fill="none" stroke="#2A1810" stroke-width="9" stroke-linecap="round"/>
+  <path d="M126 122 C124 134 118 144 110 150" fill="none" stroke="#D7266B" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="134" cy="108" rx="10" ry="5" fill="#FF8FA3" stroke="#2A1810" stroke-width="3.5" transform="rotate(-25 134 108)"/>
+  <!-- ojo y boca -->
+  <circle cx="152" cy="94" r="8" fill="#2A1810"/>
+  <circle cx="155" cy="91" r="3" fill="#FFF7EC"/>
+  <path d="M160 106 Q166 109 168 102" fill="none" stroke="#2A1810" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="150" cy="108" rx="5" ry="3" fill="#FF8FA3" opacity=".9"/>
+  <!-- hoja de almendro -->
+  <path d="M150 178 C160 160 186 156 196 162 C188 178 168 186 150 178 Z" fill="#B5763F" stroke="#2A1810" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M154 176 C168 170 180 166 192 163" fill="none" stroke="#7A4A26" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

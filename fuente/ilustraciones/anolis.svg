@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Anolis">
+  <defs>
+    <g id="s" fill="#B5763F">
+      <path d="M78 122 C58 134 36 148 12 166 C9 169 12 172 16 170 C40 156 62 146 84 136 Z"/>
+      <ellipse cx="110" cy="116" rx="40" ry="14" transform="rotate(-18 110 116)"/>
+      <path d="M136 98 C140 84 158 78 176 82 C188 85 188 93 180 98 C168 104 150 110 140 112 Z"/>
+    </g>
+    <g id="piernas" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M132 112 L142 128"/>
+      <path d="M86 128 L86 144"/>
+    </g>
+  </defs>
+  <ellipse cx="100" cy="188" rx="80" ry="7" fill="#2A1810" opacity=".1"/>
+  <!-- rama diagonal -->
+  <path d="M8 178 C70 160 130 140 194 124" fill="none" stroke="#2A1810" stroke-width="17" stroke-linecap="round"/>
+  <path d="M8 178 C70 160 130 140 194 124" fill="none" stroke="#9A6A45" stroke-width="10" stroke-linecap="round"/>
+  <path d="M40 166 C34 152 38 140 46 136 C52 146 50 158 40 166 Z" fill="#8BD346" stroke="#2A1810" stroke-width="4" stroke-linejoin="round"/>
+  <use href="#piernas" stroke="#2A1810" stroke-width="15"/>
+  <use href="#piernas" stroke="#B5763F" stroke-width="8"/>
+  <!-- papada (abanico) -->
+  <path d="M140 108 C128 128 144 150 164 136 C172 128 170 116 160 104 Z" fill="#FF6B3D" stroke="#2A1810" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M146 116 C142 126 148 138 158 134" fill="none" stroke="#FFC53D" stroke-width="4" stroke-linecap="round"/>
+  <use href="#s" stroke="#2A1810" stroke-width="10" stroke-linejoin="round"/>
+  <use href="#s"/>
+  <!-- patrón de la espalda -->
+  <g fill="#F1C48F">
+    <path d="M86 112 l6 -5 l6 5 l-6 5 Z"/><path d="M104 106 l6 -5 l6 5 l-6 5 Z"/><path d="M122 100 l6 -5 l6 5 l-6 5 Z"/>
+    <path d="M68 128 l5 -4 l5 4 l-5 4 Z"/>
+  </g>
+  <!-- patitas -->
+  <ellipse cx="145" cy="132" rx="8" ry="4.5" fill="#B5763F" stroke="#2A1810" stroke-width="4" transform="rotate(-14 145 132)"/>
+  <ellipse cx="88" cy="148" rx="8" ry="4.5" fill="#B5763F" stroke="#2A1810" stroke-width="4" transform="rotate(-14 88 148)"/>
+  <!-- ojo -->
+  <circle cx="162" cy="90" r="7.5" fill="#2A1810" stroke="#FFC53D" stroke-width="2.5"/>
+  <circle cx="164.5" cy="87.5" r="2.6" fill="#FFF7EC"/>
+  <path d="M170 98 Q178 99 184 93" fill="none" stroke="#2A1810" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="166" cy="102" rx="5" ry="3" fill="#FF8FA3" opacity=".85"/>
+</svg>

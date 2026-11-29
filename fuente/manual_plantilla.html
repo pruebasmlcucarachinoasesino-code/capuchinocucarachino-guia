@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de marca · CAPUCHINOCUCARACHINO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--espresso:#2A1810;--moka:#6B3F26;--capuchino:#C98A4B;--espuma:#FFF7EC;--leche:#F4E6D4;--hoja:#1F7A45;--brote:#8BD346;--antojito:#FF6B3D;--miel:#FFC53D;--agua:#1FA8A0;
+--t:"Fredoka","Baloo 2","Trebuchet MS",system-ui,sans-serif;--x:"Nunito","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--espuma);color:var(--espresso);font-family:var(--x);line-height:1.55}
+h1,h2,h3{font-family:var(--t);margin:0;line-height:1.1}
+.c{max-width:1040px;margin:0 auto;padding:0 22px}
+section{padding:40px 0;border-bottom:2.5px dashed var(--leche)}
+.eti{font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--moka)}
+h2{font-size:34px;margin:6px 0 16px}
+p{margin:0 0 10px}
+.portada{padding:44px 0 36px;text-align:center}
+.logo-h{display:inline-flex;align-items:center;gap:18px}
+.logo-h .iso{width:120px;height:120px}
+.palabra{display:flex;flex-direction:column;font-family:var(--t);font-weight:700;font-size:46px;line-height:.92;letter-spacing:.02em;text-align:left}
+.palabra span:last-child{color:var(--capuchino);-webkit-text-stroke:1px var(--moka)}
+.lema{display:inline-block;margin-top:22px;background:var(--antojito);border:2.5px solid var(--espresso);border-radius:14px;padding:8px 20px;font-family:var(--t);font-weight:600;font-size:24px;box-shadow:3px 3px 0 var(--espresso);transform:rotate(-2deg)}
+.fecha{margin-top:18px;color:var(--moka);font-size:14px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.caja{background:#fff;border:2.5px solid var(--espresso);border-radius:22px;padding:20px;box-shadow:4px 4px 0 var(--espresso)}
+.caja h3{font-size:22px;margin-bottom:8px}
+.variante{display:grid;place-items:center;min-height:200px;border-radius:22px;border:2.5px solid var(--espresso);padding:22px;box-shadow:4px 4px 0 var(--espresso)}
+.variante small{display:block;margin-top:10px;font-weight:800;font-size:13px}
+.oscuro{background:var(--espresso);color:var(--espuma)}
+.oscuro .palabra span:last-child{color:var(--miel);-webkit-text-stroke:0}
+.oscuro .iso{background:var(--espuma);border-radius:50%;padding:6px}
+.mini .iso{width:64px;height:64px}.mini .palabra{font-size:24px}
+.muestra{border:2.5px solid var(--espresso);border-radius:22px;overflow:hidden;box-shadow:4px 4px 0 var(--espresso);background:#fff}
+.muestra div{height:110px;border-bottom:2.5px solid var(--espresso)}
+.muestra p{margin:0;padding:12px 14px 14px;font-size:14px}
+.muestra b{font-family:var(--t);font-size:19px;font-weight:600;display:block}
+.muestra code{font-weight:800;font-size:14px}
+.rasgos{display:flex;flex-wrap:wrap;gap:10px}
+.rasgo{border:2px solid var(--espresso);border-radius:999px;padding:6px 14px;font-weight:800;background:#fff}
+.si-no{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.si-no ul{margin:0;padding-left:20px}
+.si{border-color:var(--hoja)}.no{border-color:var(--antojito)}
+.tipo1{font-family:var(--t);font-weight:700;font-size:52px;line-height:1}
+.tipo2{font-family:var(--x);font-size:18px}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.galeria figure{margin:0;border:2.5px solid var(--espresso);border-radius:20px;box-shadow:3px 3px 0 var(--espresso);padding:10px;text-align:center}
+.galeria img{width:100%;aspect-ratio:1}
+.galeria figcaption{font-family:var(--t);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 22px;border:2.5px solid var(--espresso);border-radius:999px;font-family:var(--t);font-weight:600;font-size:17px;box-shadow:4px 4px 0 var(--espresso);background:var(--espuma)}
+.b1{background:var(--antojito)}.b2{background:var(--hoja);color:#fff}.b3{background:var(--miel)}
+.nota{background:#FFF3CF;border:2px solid var(--espresso);border-radius:14px;padding:12px 16px;font-weight:700}
+</style>
+</head>
+<body>
+<header class="portada">
+  <div class="c">
+    <div class="logo-h"><div class="iso">{{ISOTIPO}}</div><div class="palabra"><span>CAPUCHINO</span><span>CUCARACHINO</span></div></div>
+    <div><span class="lema">{{SLOGAN}}</span></div>
+    <p class="fecha">Manual de marca · primera propuesta · {{FECHA}}</p>
+  </div>
+</header>
+
+<section>
+  <div class="c">
+    <span class="eti">1 · La idea</span>
+    <h2>La cafetería de los bichos</h2>
+    <div class="grid g2">
+      <div class="caja"><h3>El concepto</h3><p>Nuestro vaso de moscas se sirve como un capuchino: un vaso con su espuma y, en lugar de vapor, un bichito que se asoma con sus antenas. Así nace <b>Capu</b>, la mascota de la marca.</p><p>A las moscas les decimos <b>antojitos</b>: suena rico, es muy mexicano y le quita lo “asqueroso” al producto.</p></div>
+      <div class="caja"><h3>Personalidad</h3><div class="rasgos"><span class="rasgo">😄 Divertida</span><span class="rasgo">🤓 Sabe del tema</span><span class="rasgo">🤝 Cercana</span><span class="rasgo">🌮 Muy mexicana</span><span class="rasgo">✅ Honesta</span></div><p style="margin-top:12px">Como el amigo que sabe de bichos y te explica sin hacerte sentir mal por preguntar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="c">
+    <span class="eti">2 · Logo</span>
+    <h2>Versiones del logo</h2>
+    <div class="grid g3">
+      <div class="variante" style="background:var(--espuma)"><div><div class="logo-h mini"><div class="iso">{{ISOTIPO}}</div><div class="palabra"><span>CAPUCHINO</span><span>CUCARACHINO</span></div></div><small>Horizontal · fondo claro (principal)</small></div></div>
+      <div class="variante oscuro"><div><div class="logo-h mini"><div class="iso">{{ISOTIPO}}</div><div class="palabra"><span>CAPUCHINO</span><span>CUCARACHINO</span></div></div><small>Horizontal · fondo oscuro</small></div></div>
+      <div class="variante" style="background:var(--leche)"><div style="text-align:center"><div class="iso" style="width:120px;height:120px;margin:0 auto">{{ISOTIPO}}</div><small>Isotipo “Capu” · ícono, sello, redes</small></div></div>
+    </div>
+    <p style="margin-top:18px" class="nota">Tamaño mínimo del isotipo: 24 px en pantalla o 1 cm impreso. Siempre con espacio libre alrededor del ancho de una antena.</p>
+  </div>
+</section>
+
+<section>
+  <div class="c">
+    <span class="eti">3 · Lema</span>
+    <h2>{{SLOGAN}}</h2>
+    <p>Alternativas para probar: <b>“Vivitos y coleando, directo a su plato”</b> · <b>“Recién servidos, siempre vivos”</b>.</p>
+  </div>
+</section>
+
+<section>
+  <div class="c">
+    <span class="eti">4 · Colores</span>
+    <h2>Paleta café + terrario</h2>
+    <div class="grid g3">
+      <div class="muestra"><div style="background:#2A1810"></div><p><b>Espresso</b><code>#2A1810</code><br>Textos, contornos y fondos oscuros.</p></div>
+      <div class="muestra"><div style="background:#C98A4B"></div><p><b>Capuchino</b><code>#C98A4B</code><br>Color de marca: la taza y el nombre.</p></div>
+      <div class="muestra"><div style="background:#FFF7EC"></div><p><b>Espuma</b><code>#FFF7EC</code><br>Fondo principal.</p></div>
+      <div class="muestra"><div style="background:#FF6B3D"></div><p><b>Antojito</b><code>#FF6B3D</code><br>Botones de compra y lo más importante.</p></div>
+      <div class="muestra"><div style="background:#1F7A45"></div><p><b>Hoja</b><code>#1F7A45</code><br>Botón de llamar y confirmaciones.</p></div>
+      <div class="muestra"><div style="background:#FFC53D"></div><p><b>Miel</b><code>#FFC53D</code><br>Etiquetas, avisos y detalles alegres.</p></div>
+      <div class="muestra"><div style="background:#6B3F26"></div><p><b>Moka</b><code>#6B3F26</code><br>Textos secundarios.</p></div>
+      <div class="muestra"><div style="background:#F4E6D4"></div><p><b>Leche</b><code>#F4E6D4</code><br>Fondos de secciones.</p></div>
+      <div class="muestra"><div style="background:#8BD346"></div><p><b>Brote</b><code>#8BD346</code><br>Plantas y detalles verdes.</p></div>
+      <div class="muestra"><div style="background:#1FA8A0"></div><p><b>Agua</b><code>#1FA8A0</code><br>Agua, humedad y peces.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="c">
+    <span class="eti">5 · Letras</span>
+    <h2>Tipografía</h2>
+    <div class="grid g2">
+      <div class="caja"><p class="eti">Títulos · Fredoka</p><p class="tipo1">¡A comer, Capu!</p><p>Redondita y amigable. Gratis en Google Fonts.</p></div>
+      <div class="caja"><p class="eti">Textos · Nunito</p><p class="tipo2">Da unos golpecitos al vaso para que las moscas bajen y sírvelas cerca de tu mascota.</p><p>Muy fácil de leer en el celular. Gratis en Google Fonts.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="c">
+    <span class="eti">6 · Ilustración</span>
+    <h2>Estilo de los personajes</h2>
+    <p>Contorno café grueso, colores planos, ojos grandes con brillo y cachetes rosas. Todos se ven de la misma familia.</p>
+    <div class="galeria" style="margin-top:16px">{{GALERIA}}</div>
+  </div>
+</section>
+
+<section>
+  <div class="c">
+    <span class="eti">7 · Cómo hablamos</span>
+    <h2>Tono de voz</h2>
+    <div class="si-no">
+      <div class="caja si"><h3>Sí</h3><ul><li>Hablamos de tú.</li><li>Frases cortas y claras.</li><li>Palabras de cafetería y antojitos: servir, resurtir, ¡a comer!</li><li>Datos útiles primero, chiste después.</li></ul></div>
+      <div class="caja no"><h3>No</h3><ul><li>Palabras que den asco o miedo.</li><li>Burlarnos del cliente o de lo que no sabe.</li><li>Prometer lo que no sabemos (cuánto dura un vaso, por ejemplo).</li><li>Tecnicismos sin explicar.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section style="border-bottom:0">
+  <div class="c">
+    <span class="eti">8 · Botones y tarjetas</span>
+    <h2>Estilo “sticker”</h2>
+    <p>Bordes gruesos color espresso y una sombra sólida desplazada. Se ve moderno, juguetón y combina con las ilustraciones.</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:14px"><span class="btn b1">Resurtir antojitos</span><span class="btn b2">Llamar para dudas</span><span class="btn b3">Ver su guía</span><span class="btn">Cómo servir</span></div>
+  </div>
+</section>
+</body>
+</html>

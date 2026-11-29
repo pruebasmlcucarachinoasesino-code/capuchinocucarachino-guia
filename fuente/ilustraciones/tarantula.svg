@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Tarántula">
+  <defs>
+    <g id="patas" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path pathLength="100" d="M78 110 Q48 88 30 100 Q20 108 16 126"/>
+      <path pathLength="100" d="M76 120 Q40 110 22 136 Q14 148 12 160"/>
+      <path pathLength="100" d="M78 130 Q48 140 34 164 Q30 172 30 182"/>
+      <path pathLength="100" d="M86 136 Q66 156 62 178 Q61 184 64 188"/>
+      <path pathLength="100" d="M122 110 Q152 88 170 100 Q180 108 184 126"/>
+      <path pathLength="100" d="M124 120 Q160 110 178 136 Q186 148 188 160"/>
+      <path pathLength="100" d="M122 130 Q152 140 166 164 Q170 172 170 182"/>
+      <path pathLength="100" d="M114 136 Q134 156 138 178 Q139 184 136 188"/>
+    </g>
+    <g id="s" fill="#3B2B24">
+      <ellipse cx="100" cy="70" rx="42" ry="37"/>
+      <ellipse cx="100" cy="122" rx="42" ry="33"/>
+      <ellipse cx="74" cy="148" rx="8" ry="12" transform="rotate(20 74 148)"/>
+      <ellipse cx="126" cy="148" rx="8" ry="12" transform="rotate(-20 126 148)"/>
+    </g>
+  </defs>
+  <ellipse cx="100" cy="192" rx="76" ry="7" fill="#2A1810" opacity=".1"/>
+  <use href="#patas" stroke="#2A1810" stroke-width="17"/>
+  <use href="#patas" stroke="#4A3830" stroke-width="10"/>
+  <!-- rodillas rojas (Brachypelma) -->
+  <use href="#patas" stroke="#FF7A3D" stroke-width="10" stroke-dasharray="0 40 14 100"/>
+  <use href="#patas" stroke="#FFC53D" stroke-width="10" stroke-dasharray="0 88 6 100" opacity=".85"/>
+  <use href="#s" stroke="#2A1810" stroke-width="10" stroke-linejoin="round"/>
+  <use href="#s"/>
+  <!-- pelitos rojizos del abdomen -->
+  <g fill="none" stroke="#C9643B" stroke-width="3" stroke-linecap="round">
+    <path d="M78 52 l-4 -6"/><path d="M92 44 l-1 -7"/><path d="M108 44 l1 -7"/><path d="M122 52 l4 -6"/>
+    <path d="M70 70 l-6 -2"/><path d="M130 70 l6 -2"/><path d="M86 62 l-2 -5"/><path d="M114 62 l2 -5"/>
+  </g>
+  <!-- borde naranja del caparazón -->
+  <ellipse cx="100" cy="120" rx="32" ry="24" fill="none" stroke="#FF7A3D" stroke-width="4" stroke-dasharray="7 6"/>
+  <!-- ojos -->
+  <circle cx="100" cy="102" r="3" fill="#120A06"/>
+  <circle cx="87" cy="118" r="11" fill="#120A06"/>
+  <circle cx="113" cy="118" r="11" fill="#120A06"/>
+  <circle cx="91" cy="113.5" r="4.2" fill="#FFF7EC"/>
+  <circle cx="117" cy="113.5" r="4.2" fill="#FFF7EC"/>
+  <circle cx="84" cy="123" r="1.8" fill="#FFF7EC"/>
+  <circle cx="110" cy="123" r="1.8" fill="#FFF7EC"/>
+  <!-- colmillos -->
+  <path d="M92 146 Q90 158 95 160 Q98 152 99 146 Z" fill="#2A1810" stroke="#2A1810" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M108 146 Q110 158 105 160 Q102 152 101 146 Z" fill="#2A1810" stroke="#2A1810" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M86 138 Q100 146 114 138" fill="none" stroke="#120A06" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- cachetes -->
+  <ellipse cx="74" cy="132" rx="7" ry="4" fill="#FF8FA3" opacity=".8"/>
+  <ellipse cx="126" cy="132" rx="7" ry="4" fill="#FF8FA3" opacity=".8"/>
+</svg>

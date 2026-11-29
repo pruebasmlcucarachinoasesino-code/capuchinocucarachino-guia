@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Camaleón">
+  <defs>
+    <g id="s" fill="#3BB273">
+      <path d="M56 118 C56 86 84 72 112 76 C136 80 150 94 148 114 C146 134 124 142 100 142 C74 142 56 134 56 118 Z"/>
+      <path d="M136 100 C136 72 150 54 164 54 C170 68 176 86 186 104 C190 118 178 130 160 130 C146 130 136 118 136 100 Z"/>
+    </g>
+    <g id="cola" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M64 120 C40 122 28 142 36 162 C42 178 64 176 64 162 C64 150 50 150 50 160"/>
+    </g>
+    <g id="piernas" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M130 132 L140 150"/>
+      <path d="M78 134 L70 152"/>
+    </g>
+  </defs>
+  <ellipse cx="100" cy="186" rx="80" ry="7" fill="#2A1810" opacity=".1"/>
+  <!-- rama -->
+  <path d="M6 158 C60 150 140 152 194 146" fill="none" stroke="#2A1810" stroke-width="17" stroke-linecap="round"/>
+  <path d="M6 158 C60 150 140 152 194 146" fill="none" stroke="#9A6A45" stroke-width="10" stroke-linecap="round"/>
+  <path d="M170 148 C176 134 190 130 196 132 C192 146 182 150 170 148 Z" fill="#8BD346" stroke="#2A1810" stroke-width="4" stroke-linejoin="round"/>
+  <use href="#cola" stroke="#2A1810" stroke-width="22"/>
+  <use href="#cola" stroke="#3BB273" stroke-width="13"/>
+  <use href="#piernas" stroke="#2A1810" stroke-width="18"/>
+  <use href="#piernas" stroke="#3BB273" stroke-width="10"/>
+  <use href="#s" stroke="#2A1810" stroke-width="10" stroke-linejoin="round"/>
+  <use href="#s"/>
+  <!-- rayas -->
+  <g fill="#FFC53D" opacity=".95">
+    <ellipse cx="90" cy="110" rx="7" ry="22"/>
+    <ellipse cx="116" cy="108" rx="6" ry="20"/>
+  </g>
+  <g fill="#1FA8A0" opacity=".55">
+    <circle cx="74" cy="122" r="4"/><circle cx="102" cy="128" r="4"/><circle cx="130" cy="120" r="3.5"/>
+  </g>
+  <!-- cresta -->
+  <path d="M70 90 l6 -8 l6 6 l6 -9 l6 7 l7 -8 l6 7 l7 -6" fill="none" stroke="#2A1810" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- patitas sobre la rama -->
+  <ellipse cx="143" cy="151" rx="9" ry="5" fill="#3BB273" stroke="#2A1810" stroke-width="4"/>
+  <ellipse cx="68" cy="153" rx="9" ry="5" fill="#3BB273" stroke="#2A1810" stroke-width="4"/>
+  <!-- ojo torreta -->
+  <circle cx="166" cy="98" r="14" fill="#3BB273" stroke="#2A1810" stroke-width="4.5"/>
+  <circle cx="171" cy="97" r="6" fill="#2A1810"/>
+  <circle cx="173" cy="95" r="2" fill="#FFF7EC"/>
+  <path d="M160 116 Q172 122 184 112" fill="none" stroke="#2A1810" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="160" cy="122" rx="6" ry="3.4" fill="#FF8FA3" opacity=".85"/>
+</svg>

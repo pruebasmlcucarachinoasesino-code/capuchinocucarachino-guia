@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Mosca funebris">
+  <defs>
+    <g id="patas" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M76 126 L48 130 L34 154"/>
+      <path d="M78 140 L54 160 L48 184"/>
+      <path d="M88 150 L80 174 L80 192"/>
+      <path d="M124 126 L152 130 L166 154"/>
+      <path d="M122 140 L146 160 L152 184"/>
+      <path d="M112 150 L120 174 L120 192"/>
+    </g>
+    <clipPath id="panza"><ellipse cx="100" cy="146" rx="36" ry="32"/></clipPath>
+  </defs>
+  <ellipse cx="100" cy="194" rx="72" ry="6" fill="#2A1810" opacity=".1"/>
+  <use href="#patas" stroke="#2A1810" stroke-width="8"/>
+  <!-- alitas cortas (no vuela) -->
+  <g stroke="#2A1810" stroke-width="4" stroke-linejoin="round">
+    <path d="M70 108 C54 94 45 106 52 116 C57 124 68 122 70 114 Z" fill="#FFF7EC"/>
+    <path d="M130 108 C146 94 155 106 148 116 C143 124 132 122 130 114 Z" fill="#FFF7EC"/>
+  </g>
+  <!-- panza oscura con rayas -->
+  <ellipse cx="100" cy="146" rx="36" ry="32" fill="#7A4A2A" stroke="#2A1810" stroke-width="5"/>
+  <g clip-path="url(#panza)" fill="#3E2416">
+    <rect x="60" y="140" width="80" height="8"/>
+    <rect x="60" y="154" width="80" height="9"/>
+    <rect x="60" y="169" width="80" height="14"/>
+  </g>
+  <ellipse cx="100" cy="146" rx="36" ry="32" fill="none" stroke="#2A1810" stroke-width="5"/>
+  <!-- tórax -->
+  <ellipse cx="100" cy="114" rx="33" ry="23" fill="#6B3F26" stroke="#2A1810" stroke-width="5"/>
+  <g stroke="#2A1810" stroke-width="2.8" stroke-linecap="round"><path d="M86 100 l-2 -6"/><path d="M100 98 v-6"/><path d="M114 100 l2 -6"/></g>
+  <!-- antenas -->
+  <g fill="none" stroke="#2A1810" stroke-width="4.5" stroke-linecap="round">
+    <path d="M90 40 C88 28 80 20 72 18"/>
+    <path d="M110 40 C112 28 120 20 128 18"/>
+  </g>
+  <circle cx="72" cy="18" r="4.5" fill="#2A1810"/>
+  <circle cx="128" cy="18" r="4.5" fill="#2A1810"/>
+  <!-- cabeza -->
+  <circle cx="100" cy="70" r="36" fill="#8A5A3B" stroke="#2A1810" stroke-width="5"/>
+  <!-- ojos rojos -->
+  <ellipse cx="77" cy="68" rx="18" ry="21" fill="#E23D3D" stroke="#2A1810" stroke-width="4.5"/>
+  <ellipse cx="123" cy="68" rx="18" ry="21" fill="#E23D3D" stroke="#2A1810" stroke-width="4.5"/>
+  <g fill="#B81F2E" opacity=".55">
+    <circle cx="72" cy="75" r="2.6"/><circle cx="79" cy="80" r="2.6"/><circle cx="85" cy="71" r="2.6"/>
+    <circle cx="118" cy="75" r="2.6"/><circle cx="125" cy="80" r="2.6"/><circle cx="131" cy="71" r="2.6"/>
+  </g>
+  <circle cx="83" cy="59" r="6" fill="#FFF7EC"/>
+  <circle cx="129" cy="59" r="6" fill="#FFF7EC"/>
+  <circle cx="72" cy="77" r="2.2" fill="#FFF7EC"/>
+  <circle cx="118" cy="77" r="2.2" fill="#FFF7EC"/>
+  <path d="M90 90 Q100 99 110 90" fill="none" stroke="#2A1810" stroke-width="3.8" stroke-linecap="round"/>
+  <ellipse cx="100" cy="84" rx="4.4" ry="2.6" fill="#FF8FA3" opacity=".9"/>
+</svg>

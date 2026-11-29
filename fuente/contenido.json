@@ -1,0 +1,539 @@
+{
+  "config": {
+    "telefonos": ["5644494752", "5644494762"],
+    "mercadoLibre": {
+      "tienda": "https://listado.mercadolibre.com.mx/_CustId_3702179334",
+      "melanogaster": "https://www.mercadolibre.com.mx/mosca-de-la-fruta-sin-alas-alimento-vivo-reptiles-anfibios/up/MLMU5697246952?pdp_filters=seller_id%3A3702179334",
+      "funebris": "https://www.mercadolibre.com.mx/alimento-vivo-mosca-de-fruta-grande-funebris/up/MLMU5984336539?pdp_filters=seller_id%3A3702179334",
+      "grillo": "https://www.mercadolibre.com.mx/grillo-vivo-juvenil-34-50-piezas-alimento-de-reptiles/up/MLMU6041730196?pdp_filters=seller_id%3A3702179334",
+      "mangle": "https://www.mercadolibre.com.mx/tronco-de-mangle-altura-15-cm-sin-curar/up/MLMU5956258156?pdp_filters=seller_id%3A3702179334",
+      "manzanita": "https://www.mercadolibre.com.mx/tronco-manzanita-para-acuario-sin-curar/up/MLMU5900628435?pdp_filters=seller_id%3A3702179334",
+      "nano-cubo": "https://www.mercadolibre.com.mx/mini-cubo-terrario-para-insectos-aranas-ninfas-6x65x65-cm/up/MLMU5955873072?pdp_filters=seller_id%3A3702179334"
+    }
+  },
+  "marca": {
+    "nombre": "CAPUCHINOCUCARACHINO",
+    "slogan": "Antojitos vivos para tu mascota"
+  },
+  "hero": {
+    "etiqueta": "Guía de cuidados",
+    "titulo": "¿Quién se come tus antojitos?",
+    "subtitulo": "Elige a tu mascota y descubre cómo cuidarla, qué antojito darle y datos que te van a sorprender.",
+    "boton": "Elegir mi mascota",
+    "boton2": "Conoce las moscas"
+  },
+  "antojitos": {
+    "titulo": "Conoce tus antojitos",
+    "subtitulo": "Dos tamaños de mosca de la fruta, las dos de alas cortas: no vuelan. Así cada mascota come a su medida.",
+    "lista": [
+      {
+        "id": "melanogaster",
+        "nombre": "Mosca melanogaster",
+        "cientifico": "Drosophila melanogaster",
+        "apodo": "La chiquita",
+        "resumen": "Chiquita y de alas cortas: no vuela. Ideal para crías, ranitas, salamandras, peces de superficie y arañas pequeñas.",
+        "guia": "mosca-melanogaster",
+        "ilustracion": "mosca-melanogaster",
+        "fondo": "#FFE9C7"
+      },
+      {
+        "id": "funebris",
+        "nombre": "Mosca funebris",
+        "cientifico": "Drosophila funebris",
+        "apodo": "La grandota",
+        "resumen": "De unos 4 mm y de alas cortas: no vuela. Más alimento en cada mosca para arañas saltarinas y otros insectívoros que ya crecieron.",
+        "guia": "mosca-funebris",
+        "ilustracion": "mosca-funebris",
+        "fondo": "#F1DCCB"
+      },
+      {
+        "id": "grillo",
+        "nombre": "Grillo juvenil",
+        "apodo": "Para los grandes",
+        "resumen": "50 grillos domésticos de 1.5 a 2 cm para reptiles, ranas grandes, tarántulas y mantis adultas. Espolvoréalos con calcio y vitaminas antes de servirlos.",
+        "ilustracion": "grillo",
+        "fondo": "#F8E3CF"
+      }
+    ],
+    "comparacion": {
+      "titulo": "¿Melanogaster o funebris?",
+      "filas": [
+        { "tema": "Tamaño", "melanogaster": "Chiquita: 2 a 3 mm", "funebris": "Grande: unos 4 mm" },
+        { "tema": "¿Cuántas trae?", "melanogaster": "Alrededor de 70 a 100 por vaso", "funebris": "Alrededor de 70 a 100 por vaso" },
+        { "tema": "¿Para quién?", "melanogaster": "Crías, ranitas, salamandras, peces de superficie y arañas chiquitas", "funebris": "Arañas saltarinas y otros insectívoros que ya crecieron" },
+        { "tema": "¿Vuela?", "melanogaster": "No: es de alas cortas", "funebris": "No: también es de alas cortas" },
+        { "tema": "Su ventaja", "melanogaster": "Cabe en las bocas más chiquitas", "funebris": "Más alimento en cada mosca" },
+        { "tema": "¿Cuándo usarla?", "melanogaster": "En las primeras semanas de vida de tu mascota", "funebris": "Cuando ya se come varias melanogaster sin problema" }
+      ],
+      "regla": "Regla de oro: el antojito debe ser más chico que la cabeza de tu mascota. Si dudas, empieza con melanogaster y cambia a funebris cuando crezca."
+    }
+  },
+  "servir": {
+    "titulo": "Cómo servirlas",
+    "pasos": [
+      { "icono": "golpe", "titulo": "Golpecito", "texto": "Da unos golpecitos al vaso sobre la mesa para que las moscas bajen." },
+      { "icono": "frasco", "titulo": "Separa", "texto": "Abre rápido y pasa unas cuantas a un frasquito limpio." },
+      { "icono": "polvo", "titulo": "Polvito", "texto": "Si tu mascota lo necesita, agrega calcio o vitaminas y agita suave." },
+      { "icono": "plato", "titulo": "¡A comer!", "texto": "Sírvelas cerca de tu mascota y cierra bien tu vaso." }
+    ]
+  },
+  "guiasMoscas": [
+    {
+      "id": "mosca-melanogaster",
+      "antojito": "melanogaster",
+      "nombre": "Mosca melanogaster",
+      "cientifico": "Drosophila melanogaster",
+      "grupo": "Antojito",
+      "fondo": "#FFE9C7",
+      "gancho": "Chiquita, sin alas y la favorita de las crías.",
+      "ficha": [
+        { "icono": "regla", "etiqueta": "Tamaño", "valor": "2–3 mm" },
+        { "icono": "ala", "etiqueta": "¿Vuela?", "valor": "No: es de alas cortas" },
+        { "icono": "vaso", "etiqueta": "Cada vaso trae", "valor": "70 a 100 moscas" },
+        { "icono": "corazon", "etiqueta": "Ideal para", "valor": "Crías y mascotas chiquitas" }
+      ],
+      "cuidados": [
+        "Cada vaso trae alrededor de 70 a 100 moscas, y sus larvas (los gusanitos de la papilla) siguen dando moscas nuevas.",
+        "Guárdalo a temperatura ambiente, entre 20 y 25 °C, lejos del sol directo. Ni refri ni junto a algo caliente.",
+        "No tapes la tapa microperforada: deja pasar el aire y evita que se escapen.",
+        "El material de adentro es para que suban y descansen: no lo saques.",
+        "Recoge tu paquete en cuanto llegue: el frío o el calor de la paquetería le hacen daño.",
+        "Cuando ya no salgan moscas nuevas y la papilla se vea seca o con hongo, es hora de resurtir."
+      ],
+      "manejoTips": [
+        "Sirve pocas y ve sumando: es mejor que se las coma todas a que sobren.",
+        "Retira las moscas que tu mascota no se coma en 24 horas.",
+        "Un embudo de papel te ayuda a pasarlas sin que se escapen."
+      ],
+      "dato": "Su nombre significa “panza negra”. Es uno de los animales más estudiados por la ciencia: ¡ha ayudado a ganar varios premios Nobel!",
+      "error": "Dejar el vaso al sol o junto a algo caliente: el calor acaba con el cultivo."
+    },
+    {
+      "id": "mosca-funebris",
+      "antojito": "funebris",
+      "nombre": "Mosca funebris",
+      "cientifico": "Drosophila funebris",
+      "grupo": "Antojito",
+      "fondo": "#F1DCCB",
+      "gancho": "La grandota: unos 4 mm de puro antojito, y tampoco vuela.",
+      "ficha": [
+        { "icono": "regla", "etiqueta": "Tamaño", "valor": "Unos 4 mm" },
+        { "icono": "ala", "etiqueta": "¿Vuela?", "valor": "No: es de alas cortas" },
+        { "icono": "vaso", "etiqueta": "Cada vaso trae", "valor": "70 a 100 moscas" },
+        { "icono": "corazon", "etiqueta": "Ideal para", "valor": "Juveniles y adultos" }
+      ],
+      "cuidados": [
+        "Cada vaso trae alrededor de 70 a 100 moscas, y sus larvas (los gusanitos de la papilla) siguen dando moscas nuevas.",
+        "Guárdalo a temperatura ambiente, entre 20 y 25 °C, lejos del sol directo. Ni refri ni junto a algo caliente.",
+        "No tapes la tapa microperforada: deja pasar el aire y evita que se escapen.",
+        "El material de adentro es para que suban y descansen: no lo saques.",
+        "Recoge tu paquete en cuanto llegue: el frío o el calor de la paquetería le hacen daño.",
+        "Cuando ya no salgan moscas nuevas y la papilla se vea seca o con hongo, es hora de resurtir."
+      ],
+      "manejoTips": [
+        "No vuelan, pero caminan rápido: abre y cierra tu vaso sin perder tiempo.",
+        "Como son más grandes, tu mascota se llena con menos moscas: ve sumando poco a poco.",
+        "Retira las moscas que tu mascota no se coma en 24 horas."
+      ],
+      "dato": "Su nombre viene del latín funebris, que significa “fúnebre”, por su color más oscuro.",
+      "error": "Dársela a una cría muy chiquita: si la mosca es más grande que su cabeza, no se la puede comer."
+    }
+  ],
+  "productos": {
+    "titulo": "Arma su hogar",
+    "subtitulo": "Troncos y terrarios para que tu mascota se sienta como en casa.",
+    "_nota": "Las hojas de almendro se agregan aquí (y a la guía del betta) cuando estén publicadas en Mercado Libre.",
+    "lista": [
+      { "id": "mangle", "nombre": "Tronco de mangle", "texto": "Tronco de 15 cm de alto con formas naturales: dale textura a tu terrario o acuario.", "nota": "Llega sin curar: límpialo y cúralo antes de usarlo." },
+      { "id": "manzanita", "nombre": "Tronco de manzanita", "texto": "Para acuarios de agua dulce: decora y da refugio a peces y camarones.", "nota": "Llega sin curar: límpialo y cúralo antes de meterlo al agua, para que no suelte taninos que cambian el pH." },
+      { "id": "nano-cubo", "nombre": "Mini cubo terrario", "texto": "De plástico transparente: 6.5 × 6.5 cm y 6 cm de alto. Para crías de araña, ninfas de mantis e insectos chiquitos.", "nota": "Ponlo en un lugar ventilado y lejos del sol directo." }
+    ]
+  },
+  "contacto": {
+    "titulo": "¿Dudas o quejas?",
+    "texto": "Llámanos y con gusto te ayudamos.",
+    "enLinea": "Solo vendemos en línea, por Mercado Libre."
+  },
+  "avisoCuidados": "Estos son cuidados básicos y generales: cada especie y cada animal es distinto. Para su salud, siempre te recomendamos acudir a un veterinario de animales exóticos.",
+  "avisos": [
+    "Esta guía da cuidados básicos y generales: cada especie y cada animal es distinto. Siempre te recomendamos acudir a un veterinario de animales exóticos.",
+    "Compra tus animales solo en criaderos legales y con sus documentos."
+  ],
+  "mascotas": [
+    {
+      "id": "rana-dardo",
+      "nombre": "Rana dardo",
+      "cientifico": "Dendrobates spp.",
+      "grupo": "Anfibio",
+      "nivel": "Intermedio",
+      "fondo": "#DCEBFF",
+      "gancho": "Joyita de colores que se come todo lo que se mueve.",
+      "ficha": [
+        { "icono": "temp", "etiqueta": "Temperatura", "valor": "22–27 °C" },
+        { "icono": "gota", "etiqueta": "Humedad", "valor": "80–100 %" },
+        { "icono": "regla", "etiqueta": "Tamaño adulto", "valor": "3–5 cm" },
+        { "icono": "reloj", "etiqueta": "Vive", "valor": "10–15 años" }
+      ],
+      "antojitos": [
+        { "id": "melanogaster", "para": "Ranitas recién salidas del agua y especies chiquitas" },
+        { "id": "funebris", "para": "Ranas juveniles y adultas" }
+      ],
+      "menu": {
+        "quien": "Toda su vida: es su comida principal.",
+        "frecuencia": "Crías: diario · Adultas: cada 2 o 3 días",
+        "porcion": "Las que se coma en 10 a 15 minutos.",
+        "semana": { "etiqueta": "Semana de una adulta", "dias": [1, 0, 1, 0, 1, 0, 0] },
+        "tip": "Espolvorea las moscas con calcio y vitaminas casi cada vez que le des de comer."
+      },
+      "casa": [
+        "Terrario más alto que ancho, con plantas vivas y tapa que guarde la humedad.",
+        "Una capa de hojarasca en el piso: ahí se esconde y caza.",
+        "Rocía 1 o 2 veces al día con agua sin cloro."
+      ],
+      "manejo": "Se ve, no se toca: su piel es muy delicada. Si tienes que moverla, guíala con un vasito.",
+      "dato": "En la naturaleza son venenosas por lo que comen (hormigas y ácaros). Las que crecen en casa comiendo moscas no producen veneno.",
+      "error": "Usar agua de la llave: el cloro le hace daño. Usa agua purificada o sin cloro.",
+      "nota": "Cómprala solo en criaderos legales y con documentos.",
+      "productos": ["manzanita", "mangle"]
+    },
+    {
+      "id": "triton",
+      "nombre": "Tritón",
+      "cientifico": "Cynops orientalis (vientre de fuego)",
+      "grupo": "Anfibio",
+      "nivel": "Principiante",
+      "fondo": "#FFE1D4",
+      "gancho": "Panza de fuego y superpoder de regeneración.",
+      "ficha": [
+        { "icono": "temp", "etiqueta": "Temperatura", "valor": "16–22 °C" },
+        { "icono": "gota", "etiqueta": "Humedad", "valor": "70–90 % (en tierra)" },
+        { "icono": "regla", "etiqueta": "Tamaño adulto", "valor": "7–10 cm" },
+        { "icono": "reloj", "etiqueta": "Vive", "valor": "10 años o más" }
+      ],
+      "antojitos": [
+        { "id": "melanogaster", "para": "Juveniles recién salidos del agua" },
+        { "id": "funebris", "para": "Juveniles más grandes" }
+      ],
+      "menu": {
+        "quien": "Juveniles que recién salieron del agua.",
+        "frecuencia": "Cada 2 o 3 días",
+        "porcion": "Las que se coma en unos 10 minutos.",
+        "semana": { "etiqueta": "Semana de un juvenil", "dias": [1, 0, 1, 0, 1, 0, 0] },
+        "tip": "De adulto vive casi todo el tiempo en el agua; ahí las moscas en la superficie son un premio."
+      },
+      "casa": [
+        "Juvenil: terrario húmedo con musgo, refugios y un platito de agua poco profunda.",
+        "Adulto: acuario fresco con una zona para salir a tierra.",
+        "Lejos del sol directo y de aparatos que den calor."
+      ],
+      "manejo": "Lo menos posible y con las manos mojadas, sin jabón ni crema. Lávate al terminar.",
+      "dato": "Si pierde una pata o la cola, le vuelve a crecer. ¡Hasta puede regenerar partes de sus ojos!",
+      "error": "Tenerlo en un lugar caliente: arriba de 24 °C se estresa y se enferma.",
+      "productos": ["mangle", "manzanita"]
+    },
+    {
+      "id": "arana-saltarina",
+      "nombre": "Araña saltarina",
+      "cientifico": "Phidippus regius",
+      "grupo": "Arácnido",
+      "nivel": "Principiante",
+      "fondo": "#FFF0C2",
+      "gancho": "Ojos enormes y curiosidad infinita.",
+      "ficha": [
+        { "icono": "temp", "etiqueta": "Temperatura", "valor": "22–28 °C" },
+        { "icono": "gota", "etiqueta": "Humedad", "valor": "50–70 %" },
+        { "icono": "regla", "etiqueta": "Tamaño adulto", "valor": "1–2 cm" },
+        { "icono": "reloj", "etiqueta": "Vive", "valor": "1–3 años" }
+      ],
+      "antojitos": [
+        { "id": "melanogaster", "para": "Crías en sus primeras mudas" },
+        { "id": "funebris", "para": "Juveniles y adultas" }
+      ],
+      "menu": {
+        "quien": "Crías y juveniles (de adulta come presas más grandes).",
+        "frecuencia": "Crías: cada 2 días · Adultas: 2 veces por semana",
+        "porcion": "Crías: 1 a 3 moscas. Retira las que no se coma en 24 horas.",
+        "semana": { "etiqueta": "Semana de una cría", "dias": [1, 0, 1, 0, 1, 0, 1] },
+        "tip": "¿Está mudando? No le des comida esos días: espera a que termine."
+      },
+      "video": {
+        "archivo": "videos/arana-saltarina.mp4",
+        "poster": "videos/arana-saltarina.jpg",
+        "titulo": "Guía rápida: cómo alimentar a tu araña saltarina. Dale play y sube el volumen.",
+        "_origen": "fuente/videos/arana-saltarina.mp4"
+      },
+      "casa": [
+        "Recipiente más alto que ancho, con ventilación y la puerta abajo o al frente.",
+        "Ramitas y hojas para trepar; arriba armará su “hamaca” de seda para dormir.",
+        "Rocía unas gotas en la pared 2 o 3 veces por semana: de ahí toma agua."
+      ],
+      "manejo": "Se deja pasear de mano en mano si vas con calma. Hazlo cerca de una superficie: salta sin avisar.",
+      "dato": "Tiene 8 ojos, ve en colores y puede saltar muchas veces el largo de su cuerpo.",
+      "error": "Abrir su recipiente por arriba: rompes la hamaca donde duerme y la estresas.",
+      "productos": ["nano-cubo", "manzanita"]
+    },
+    {
+      "id": "tarantula",
+      "nombre": "Tarántula",
+      "cientifico": "Brachypelma hamorii (rodilla roja mexicana)",
+      "grupo": "Arácnido",
+      "nivel": "Principiante",
+      "fondo": "#FFE4CC",
+      "gancho": "Peluda, tranquila y de las mascotas que más viven.",
+      "ficha": [
+        { "icono": "temp", "etiqueta": "Temperatura", "valor": "22–27 °C" },
+        { "icono": "gota", "etiqueta": "Humedad", "valor": "60–70 %" },
+        { "icono": "regla", "etiqueta": "Tamaño adulto", "valor": "Hasta 15 cm con patas" },
+        { "icono": "reloj", "etiqueta": "Vive", "valor": "Hembras: 20 años o más" }
+      ],
+      "antojitos": [
+        { "id": "melanogaster", "para": "Crías muy chiquitas" },
+        { "id": "funebris", "para": "Crías un poco más grandes" },
+        { "id": "grillo", "para": "Juveniles grandes y adultas" }
+      ],
+      "menu": {
+        "quien": "Crías (las famosas “spiderlings”).",
+        "frecuencia": "1 o 2 veces por semana",
+        "porcion": "Unas cuantas moscas. Las que no coma en un día, retíralas.",
+        "semana": { "etiqueta": "Semana de una cría", "dias": [1, 0, 0, 1, 0, 0, 0] },
+        "tip": "Si deja de comer y se ve opaca, viene una muda: no le des nada hasta que termine y se endurezca."
+      },
+      "casa": [
+        "Recipiente chico, con ventilación y fibra de coco para escarbar.",
+        "Un refugio y un platito de agua (de cría basta con humedecer una esquina).",
+        "Más ancho que alto: una caída le puede hacer mucho daño."
+      ],
+      "manejo": "Mejor no cargarla: se asusta, se puede caer y suelta pelitos que dan comezón.",
+      "dato": "Cuando muda deja una “copia” completa de sí misma, ¡con todo y colmillos! Y si perdió una pata, le sale nueva.",
+      "error": "Dejarle presas vivas durante la muda: en ese momento está muy indefensa.",
+      "nota": "Es una especie protegida: cómprala solo de criadero legal y con documentos.",
+      "productos": ["nano-cubo", "manzanita"]
+    },
+    {
+      "id": "amblipigido",
+      "nombre": "Amblipígido",
+      "cientifico": "Damon diadema / Phrynus spp.",
+      "grupo": "Arácnido",
+      "nivel": "Intermedio",
+      "fondo": "#EFE3D3",
+      "gancho": "Parece de otro planeta, pero es inofensivo.",
+      "ficha": [
+        { "icono": "temp", "etiqueta": "Temperatura", "valor": "24–28 °C" },
+        { "icono": "gota", "etiqueta": "Humedad", "valor": "70–80 %" },
+        { "icono": "regla", "etiqueta": "Tamaño adulto", "valor": "Hasta 20 cm con patas" },
+        { "icono": "reloj", "etiqueta": "Vive", "valor": "5–10 años" }
+      ],
+      "antojitos": [
+        { "id": "melanogaster", "para": "Crías recién nacidas" },
+        { "id": "funebris", "para": "Juveniles" },
+        { "id": "grillo", "para": "Adultos" }
+      ],
+      "menu": {
+        "quien": "Crías y juveniles.",
+        "frecuencia": "2 o 3 veces por semana",
+        "porcion": "Las que atrape en una noche; retira las que sobren.",
+        "semana": { "etiqueta": "Semana de un juvenil", "dias": [1, 0, 1, 0, 0, 1, 0] },
+        "tip": "Sírvele de noche: es cuando sale a cazar."
+      },
+      "casa": [
+        "Terrario alto con corteza o corcho en la pared: vive y muda colgado.",
+        "Sustrato húmedo y un refugio oscuro.",
+        "Rocía para mantener la humedad, sin encharcar."
+      ],
+      "manejo": "No se recomienda: es rapidísimo y muy frágil.",
+      "dato": "No tiene veneno ni hace telaraña. Camina con 6 patas y usa las 2 delanteras, larguísimas, como antenas.",
+      "error": "Un terrario bajo: si no tiene altura para colgarse, la muda le sale mal.",
+      "productos": ["manzanita", "mangle"]
+    },
+    {
+      "id": "mantis",
+      "nombre": "Mantis",
+      "cientifico": "Varias especies",
+      "grupo": "Insecto",
+      "nivel": "Principiante",
+      "fondo": "#E4F5D3",
+      "gancho": "Cazadora paciente que te sigue con la mirada.",
+      "ficha": [
+        { "icono": "temp", "etiqueta": "Temperatura", "valor": "22–28 °C" },
+        { "icono": "gota", "etiqueta": "Humedad", "valor": "50–70 %" },
+        { "icono": "regla", "etiqueta": "Tamaño adulto", "valor": "5–10 cm" },
+        { "icono": "reloj", "etiqueta": "Vive", "valor": "6–12 meses" }
+      ],
+      "antojitos": [
+        { "id": "melanogaster", "para": "Ninfas en sus primeras mudas" },
+        { "id": "funebris", "para": "Ninfas más grandes" },
+        { "id": "grillo", "para": "Adultas de especies grandes" }
+      ],
+      "menu": {
+        "quien": "Ninfas en sus primeras mudas.",
+        "frecuencia": "Diario o cada 2 días",
+        "porcion": "Unas cuantas moscas; si su panza se ve llena, descansa un día.",
+        "semana": { "etiqueta": "Semana de una ninfa", "dias": [1, 0, 1, 0, 1, 0, 1] },
+        "tip": "Pon las moscas a su vista: caza lo que se mueve frente a ella."
+      },
+      "casa": [
+        "Recipiente con malla o tapa ventilada: le gusta colgarse de arriba.",
+        "Altura de por lo menos 3 veces su largo, para mudar colgada.",
+        "Rocía ligero cada 1 o 2 días."
+      ],
+      "manejo": "Se deja subir a tu mano con calma. Nunca la jales: sus patas se lastiman fácil.",
+      "dato": "Gira la cabeza para mirarte, tiene 5 ojos y escucha con una sola “oreja” que tiene en el pecho.",
+      "error": "Juntar varias en un mismo recipiente: se comen entre ellas.",
+      "productos": ["nano-cubo", "manzanita"]
+    },
+    {
+      "id": "camaleon",
+      "nombre": "Camaleón",
+      "cientifico": "Chamaeleo calyptratus (velado)",
+      "grupo": "Reptil",
+      "nivel": "Avanzado",
+      "fondo": "#D5F2E3",
+      "gancho": "Ojos que giran por separado y lengua de récord.",
+      "ficha": [
+        { "icono": "temp", "etiqueta": "Temperatura", "valor": "24–29 °C (zona caliente 32–35 °C)" },
+        { "icono": "gota", "etiqueta": "Humedad", "valor": "50–70 %" },
+        { "icono": "regla", "etiqueta": "Tamaño adulto", "valor": "30–60 cm" },
+        { "icono": "reloj", "etiqueta": "Vive", "valor": "5–8 años" }
+      ],
+      "antojitos": [
+        { "id": "melanogaster", "para": "Crías recién nacidas" },
+        { "id": "funebris", "para": "Crías de unas semanas" },
+        { "id": "grillo", "para": "Juveniles grandes y adultos" }
+      ],
+      "menu": {
+        "quien": "Crías en sus primeras semanas.",
+        "frecuencia": "Crías: todos los días",
+        "porcion": "Las que se coma en unos 10 minutos.",
+        "semana": { "etiqueta": "Semana de una cría", "dias": [1, 1, 1, 1, 1, 1, 1] },
+        "tip": "Calcio en casi todas sus comidas y luz UVB: sin ellos sus huesos se debilitan."
+      },
+      "casa": [
+        "Terrario de malla, alto y con muchas plantas y ramas.",
+        "Lámpara de calor y lámpara UVB.",
+        "Rocía o usa un gotero: bebe las gotitas de las hojas."
+      ],
+      "manejo": "Poco: es de “mírame y no me toques”. Cargarlo seguido lo estresa.",
+      "dato": "Cambia de color sobre todo por su ánimo y la temperatura. Su lengua puede medir hasta 2 veces su cuerpo.",
+      "error": "Ponerle un plato de agua: casi nunca lo reconoce y se puede deshidratar.",
+      "nota": "Cómpralo solo en criaderos legales y con documentos.",
+      "productos": ["manzanita", "mangle"]
+    },
+    {
+      "id": "gecko-diurno",
+      "nombre": "Gecko diurno",
+      "cientifico": "Phelsuma grandis / P. laticauda",
+      "grupo": "Reptil",
+      "nivel": "Intermedio",
+      "fondo": "#D9F3F1",
+      "gancho": "Verde neón y escalador de vidrios.",
+      "ficha": [
+        { "icono": "temp", "etiqueta": "Temperatura", "valor": "25–30 °C" },
+        { "icono": "gota", "etiqueta": "Humedad", "valor": "50–70 %" },
+        { "icono": "regla", "etiqueta": "Tamaño adulto", "valor": "12–30 cm según especie" },
+        { "icono": "reloj", "etiqueta": "Vive", "valor": "10–20 años" }
+      ],
+      "antojitos": [
+        { "id": "melanogaster", "para": "Crías recién nacidas" },
+        { "id": "funebris", "para": "Crías y juveniles" },
+        { "id": "grillo", "para": "Adultos" }
+      ],
+      "menu": {
+        "quien": "Crías y juveniles.",
+        "frecuencia": "Crías: diario · Adultos: cada 2 o 3 días",
+        "porcion": "Las que se coma en unos 10 minutos.",
+        "semana": { "etiqueta": "Semana de una cría", "dias": [1, 1, 1, 1, 1, 1, 1] },
+        "tip": "Además de insectos come papilla de fruta especial para geckos. Pon calcio en las moscas."
+      },
+      "casa": [
+        "Terrario vertical con plantas y bambú para trepar.",
+        "Luz UVB y una zona de calor.",
+        "Rocía 1 o 2 veces al día."
+      ],
+      "manejo": "No se carga: su piel es tan delicada que se puede rasgar, y si se asusta suelta la cola.",
+      "dato": "Camina por el vidrio gracias a millones de pelitos microscópicos en sus dedos.",
+      "error": "Agarrarlo de la cola: la suelta y la nueva nunca queda igual.",
+      "nota": "Cómpralo solo en criaderos legales y con documentos.",
+      "productos": ["manzanita", "mangle"]
+    },
+    {
+      "id": "anolis",
+      "nombre": "Anolis",
+      "cientifico": "Anolis spp.",
+      "grupo": "Reptil",
+      "nivel": "Principiante",
+      "fondo": "#F8E3CF",
+      "gancho": "Presume su abanico de colores.",
+      "ficha": [
+        { "icono": "temp", "etiqueta": "Temperatura", "valor": "24–30 °C" },
+        { "icono": "gota", "etiqueta": "Humedad", "valor": "60–70 %" },
+        { "icono": "regla", "etiqueta": "Tamaño adulto", "valor": "12–20 cm con cola" },
+        { "icono": "reloj", "etiqueta": "Vive", "valor": "4–8 años" }
+      ],
+      "antojitos": [
+        { "id": "melanogaster", "para": "Crías recién nacidas" },
+        { "id": "funebris", "para": "Juveniles y adultos" }
+      ],
+      "menu": {
+        "quien": "Crías.",
+        "frecuencia": "Crías: diario · Adultos: cada 2 días",
+        "porcion": "Las que se coma en unos 10 minutos.",
+        "semana": { "etiqueta": "Semana de una cría", "dias": [1, 1, 1, 1, 1, 1, 1] },
+        "tip": "Calcio en las moscas y luz UVB: son clave para que crezca bien."
+      },
+      "casa": [
+        "Terrario alto con ramas y plantas.",
+        "Luz UVB y una zona de calor.",
+        "Rocía a diario: bebe las gotitas de las hojas."
+      ],
+      "manejo": "Es nervioso: mejor observarlo que cargarlo.",
+      "dato": "Los machos despliegan un abanico de color en la garganta para presumir o defender su territorio.",
+      "error": "Juntar dos machos: pelean hasta lastimarse.",
+      "productos": ["manzanita", "mangle"]
+    },
+    {
+      "id": "betta",
+      "nombre": "Pez betta",
+      "cientifico": "Betta splendens",
+      "grupo": "Pez",
+      "nivel": "Principiante",
+      "fondo": "#FFDCE6",
+      "gancho": "Aletas de gala y personalidad de sobra.",
+      "ficha": [
+        { "icono": "temp", "etiqueta": "Temperatura del agua", "valor": "24–28 °C" },
+        { "icono": "ola", "etiqueta": "Agua", "valor": "Sin cloro · pH 6.5–7.5" },
+        { "icono": "regla", "etiqueta": "Tamaño adulto", "valor": "6–7 cm" },
+        { "icono": "reloj", "etiqueta": "Vive", "valor": "3–5 años" }
+      ],
+      "antojitos": [
+        { "id": "melanogaster", "para": "Como premio en la superficie" },
+        { "id": "funebris", "para": "Bettas adultos, como premio" }
+      ],
+      "menu": {
+        "quien": "Juveniles y adultos, como premio.",
+        "frecuencia": "2 o 3 veces por semana",
+        "porcion": "Unas pocas en la superficie; retira las que no coma en 2 minutos.",
+        "semana": { "etiqueta": "Semana de un betta", "dias": [1, 0, 0, 1, 0, 1, 0] },
+        "tip": "Su comida diaria es alimento para betta; las moscas son el antojito que lo pone activo."
+      },
+      "casa": [
+        "Pecera de 10 litros o más, con calentador y un filtro suave.",
+        "Agua sin cloro y cambios parciales cada semana.",
+        "Hojas de almendro: oscurecen un poco el agua, como en su hábitat, y le dan escondite."
+      ],
+      "manejo": "No se saca del agua; para moverlo usa un vaso con su misma agua.",
+      "dato": "Respira aire de la superficie gracias a un órgano especial, y los machos construyen nidos de burbujas.",
+      "error": "Una pecera chiquita sin calentador: el agua fría lo enferma.",
+      "productos": ["mangle", "manzanita"]
+    }
+  ],
+  "pendientes": [],
+  "_resueltos": [
+    "Teléfonos: 5644494752 y 5644494762 son dos líneas distintas; se muestran las dos (Ameyalt, 28-nov-2026).",
+    "La funebris es de alas cortas y se vende en la misma presentación y con la misma papilla que la melanogaster.",
+    "Hojas de almendro: todavía no están publicadas en Mercado Libre.",
+    "Las recomendaciones de qué antojito darle a cada mascota están bien.",
+    "Cada vaso trae alrededor de 70 a 100 moscas.",
+    "Los datos de cuidado están bien siempre que la página diga que son cuidados básicos y generales y recomiende acudir a un veterinario.",
+    "No hay redes sociales."
+  ]
+}
