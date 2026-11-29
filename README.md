@@ -85,8 +85,15 @@ Abre `sitio/index.html` con doble clic. La vista local no carga el video ni las 
 
 ### 4. Publicar
 
-- **Si Netlify está conectado a este repositorio** (recomendado): guarda los cambios en GitHub (commit y push) y Netlify publica solo en un par de minutos.
-- **Si no:** en Netlify, entra al proyecto `capuchinocucarachino` → **Deploys** y arrastra la carpeta `sitio`.
+Netlify está ligado a este repositorio: cada vez que se sube un cambio a la rama `main` (commit y push), publica `sitio/` solo, en un par de minutos.
+
+```powershell
+git add -A
+git commit -m "Describe el cambio"
+git push
+```
+
+Si algún día se desliga, el plan B es arrastrar la carpeta `sitio` en Netlify → proyecto `capuchinocucarachino` → **Deploys**.
 
 La dirección no cambia, así que **el QR impreso sigue sirviendo**.
 
