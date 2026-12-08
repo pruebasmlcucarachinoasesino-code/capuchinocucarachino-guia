@@ -4,7 +4,7 @@
 
 | **Dato** | **Valor** |
 |---|---|
-| Fecha | 28 de noviembre de 2026 |
+| Fecha | 8 de diciembre de 2026 |
 | Archivo de donde sale la página | `fuente/contenido.json` |
 | Carpeta que publica Netlify | `sitio` |
 | Página publicada | https://capuchinocucarachino.netlify.app/ |
@@ -29,7 +29,7 @@ No hay pendientes: la guía está lista para publicarse.
 
 ## Contacto y tienda
 
-- **¿Dudas o quejas?** Llámanos y con gusto te ayudamos.
+- **¿Dudas o quejas?** Llámanos o escríbenos por WhatsApp y con gusto te ayudamos. Si tu pedido llegó en mal estado, mándanos fotos.
 - **Teléfonos:** 56 4449 4752 y 56 4449 4762
 - **Nota:** Solo vendemos en línea, por Mercado Libre.
 
@@ -38,7 +38,8 @@ No hay pendientes: la guía está lista para publicarse.
 | Tienda (todos los productos) | `https://listado.mercadolibre.com.mx/_CustId_3702179334` |
 | Mosca melanogaster | `https://www.mercadolibre.com.mx/mosca-de-la-fruta-sin-alas-alimento-vivo-reptiles-anfibios/up/MLMU5697246952` |
 | Mosca funebris | `https://www.mercadolibre.com.mx/alimento-vivo-mosca-de-fruta-grande-funebris/up/MLMU5984336539` |
-| Grillo juvenil | `https://www.mercadolibre.com.mx/grillo-vivo-juvenil-34-50-piezas-alimento-de-reptiles/up/MLMU6041730196` |
+| Grillo juvenil (50 piezas) | `https://www.mercadolibre.com.mx/grillo-vivo-juvenil-34-50-piezas-alimento-de-reptiles/up/MLMU6041730196` |
+| Grillo juvenil (100 piezas) | `https://www.mercadolibre.com.mx/grillo-vivo-juvenil-34--100-piezas--alimento-de-reptiles/up/MLMU6201787138` |
 | Tronco de mangle | `https://www.mercadolibre.com.mx/tronco-de-mangle-altura-15-cm-sin-curar/up/MLMU5956258156` |
 | Tronco de manzanita | `https://www.mercadolibre.com.mx/tronco-manzanita-para-acuario-sin-curar/up/MLMU5900628435` |
 | Mini cubo terrario | `https://www.mercadolibre.com.mx/mini-cubo-terrario-para-insectos-aranas-ninfas-6x65x65-cm/up/MLMU5955873072` |
@@ -46,17 +47,17 @@ No hay pendientes: la guía está lista para publicarse.
 ## Textos generales
 
 ### Portada
-- **Etiqueta:** Guía de cuidados
+- **Etiqueta:** Guía de cuidados (botón: al tocarlo abre las guías de mosca melanogaster, mosca funebris, grillo juvenil)
 - **Título:** ¿Quién se come tus antojitos?
 - **Texto:** Elige a tu mascota y descubre cómo cuidarla, qué antojito darle y datos que te van a sorprender.
-- **Botones:** Elegir mi mascota · Conoce las moscas
+- **Botones:** Elegir mi mascota · Conoce los antojitos
 
 ### Conoce tus antojitos
-Dos tamaños de mosca de la fruta, las dos de alas cortas: no vuelan. Así cada mascota come a su medida.
+Dos tamaños de mosca de la fruta (las dos de alas cortas: no vuelan) y grillos para los más grandes. Así cada mascota come a su medida.
 
 - **Mosca melanogaster (La chiquita):** Chiquita y de alas cortas: no vuela. Ideal para crías, ranitas, salamandras, peces de superficie y arañas pequeñas.
 - **Mosca funebris (La grandota):** De unos 4 mm y de alas cortas: no vuela. Más alimento en cada mosca para arañas saltarinas y otros insectívoros que ya crecieron.
-- **Grillo juvenil (Para los grandes):** 50 grillos domésticos de 1.5 a 2 cm para reptiles, ranas grandes, tarántulas y mantis adultas. Espolvoréalos con calcio y vitaminas antes de servirlos.
+- **Grillo juvenil (Para los grandes):** Grillos domésticos de 1.5 a 2 cm para reptiles, ranas grandes, tarántulas y mantis adultas. Elige paquete de 50 o de 100: cada uno trae 10% extra por si alguno no aguanta el viaje.
 
 **¿Melanogaster o funebris?**
 
@@ -85,7 +86,7 @@ Troncos y terrarios para que tu mascota se sienta como en casa.
 - **Al pie de la página:** Esta guía da cuidados básicos y generales: cada especie y cada animal es distinto. Siempre te recomendamos acudir a un veterinario de animales exóticos.
 - **Al pie de la página:** Compra tus animales solo en criaderos legales y con sus documentos.
 
-## Guías de las moscas
+## Guías de los antojitos
 
 ### Mosca melanogaster
 *Drosophila melanogaster*
@@ -99,12 +100,17 @@ Troncos y terrarios para que tu mascota se sienta como en casa.
 | Cada vaso trae | 70 a 100 moscas |
 | Ideal para | Crías y mascotas chiquitas |
 
+**Video:** Guía rápida: qué hacer cuando llegan tus moscas melanogaster. Dale play. (archivo `fuente/videos/melanogaster-desempaque.mp4`)
+
 **Cómo cuidar tu vaso**
-- Cada vaso trae alrededor de 70 a 100 moscas, y sus larvas (los gusanitos de la papilla) siguen dando moscas nuevas.
+- Recoge tu paquete en cuanto llegue y saca los vasos de la caja lo antes posible: el frío o el calor de la paquetería les hace daño.
+- Quítale el plástico a la tapa (solo el plástico: la tapa se queda puesta). Así respiran por el filtro blanco.
+- Después, déjalas tranquilas: ellas comen, se reproducen y ponen huevecillos en la papilla.
 - Guárdalo a temperatura ambiente, entre 20 y 25 °C, lejos del sol directo. Ni refri ni junto a algo caliente.
-- No tapes la tapa microperforada: deja pasar el aire y evita que se escapen.
 - El material de adentro es para que suban y descansen: no lo saques.
-- Recoge tu paquete en cuanto llegue: el frío o el calor de la paquetería le hacen daño.
+- Cada vaso trae alrededor de 70 a 100 moscas. Si vienen algunas muertas, es normal: viven poco y lo importante es la papilla, que ya trae huevecillos de donde saldrán moscas nuevas.
+- El vaso dura hasta 2 meses, y en algunos casos hasta 3. Cada día se verá menos bonito: es normal, ahí nacen, se reproducen y mueren.
+- ¿Llegó en mal estado? Mándanos fotos de cómo llegaron tus vasos por WhatsApp o por Mercado Libre.
 - Cuando ya no salgan moscas nuevas y la papilla se vea seca o con hongo, es hora de resurtir.
 
 **Cómo servirlas**
@@ -134,12 +140,17 @@ Troncos y terrarios para que tu mascota se sienta como en casa.
 | Cada vaso trae | 70 a 100 moscas |
 | Ideal para | Juveniles y adultos |
 
+**Video:** Guía rápida: qué hacer cuando llegan tus moscas funebris. Dale play. (archivo `fuente/videos/funebris-desempaque.mp4`)
+
 **Cómo cuidar tu vaso**
-- Cada vaso trae alrededor de 70 a 100 moscas, y sus larvas (los gusanitos de la papilla) siguen dando moscas nuevas.
+- Recoge tu paquete en cuanto llegue y saca los vasos de la caja lo antes posible: el frío o el calor de la paquetería les hace daño.
+- Quítale el plástico a la tapa (solo el plástico: la tapa se queda puesta). Así respiran por el filtro blanco.
+- Después, déjalas tranquilas: ellas comen, se reproducen y ponen huevecillos en la papilla.
 - Guárdalo a temperatura ambiente, entre 20 y 25 °C, lejos del sol directo. Ni refri ni junto a algo caliente.
-- No tapes la tapa microperforada: deja pasar el aire y evita que se escapen.
 - El material de adentro es para que suban y descansen: no lo saques.
-- Recoge tu paquete en cuanto llegue: el frío o el calor de la paquetería le hacen daño.
+- Cada vaso trae alrededor de 70 a 100 moscas. Si vienen algunas muertas, es normal: viven poco y lo importante es la papilla, que ya trae huevecillos de donde saldrán moscas nuevas.
+- El vaso dura hasta 2 meses, y en algunos casos hasta 3. Cada día se verá menos bonito: es normal, ahí nacen, se reproducen y mueren.
+- ¿Llegó en mal estado? Mándanos fotos de cómo llegaron tus vasos por WhatsApp o por Mercado Libre.
 - Cuando ya no salgan moscas nuevas y la papilla se vea seca o con hongo, es hora de resurtir.
 
 **Cómo servirlas**
@@ -156,6 +167,45 @@ Troncos y terrarios para que tu mascota se sienta como en casa.
 **¿Sabías que…?** Su nombre viene del latín funebris, que significa “fúnebre”, por su color más oscuro.
 
 **El error más común:** Dársela a una cría muy chiquita: si la mosca es más grande que su cabeza, no se la puede comer.
+
+### Grillo juvenil
+*Grillo doméstico, talla 3/4*
+
+**Frase:** Saltarín y crujiente: el antojito de los más grandes.
+
+| **Ficha** | **Valor** |
+|---|---|
+| Tamaño | 1.5–2 cm |
+| ¿Salta? | ¡Sí, y mucho! |
+| Paquetes | 50 o 100 grillos, + 10% extra |
+| Ideal para | Reptiles, ranas grandes, tarántulas y mantis |
+
+**Video:** Guía rápida: cómo desempacar tus grillos sin que se escapen. Dale play. (archivo `fuente/videos/grillo-desempaque.mp4`)
+
+**¿Te sobraron? Guárdalos así**
+- Pásalos a un vaso o recipiente con hoyitos en la tapa para que se ventilen.
+- Ponles cartón de huevo para que se escondan: puede ser el de su caja.
+- Dales trocitos de zanahoria; si se los acaban, pon más.
+- Guárdalos en un lugar fresco, lejos del sol directo.
+- Recoge tu paquete en cuanto llegue: el frío o el calor de la paquetería les hace daño.
+- Cada paquete trae 10% extra para compensar los que no aguanten el viaje.
+
+**Cómo desempacarlos**
+1. **Abre la caja.** Adentro viene la cajita de tus grillos. No la abras todavía: ¡saltan!
+2. **A la tina.** Métela en una tina o cubeta de plástico de al menos 15 cm de alto. Que no sea de cartón: lo escalan.
+3. **Ábrela adentro.** Abre la cajita dentro de la tina y agita el cartón de huevo para que bajen.
+4. **¡A comer!.** Pasa unos grillos al terrario de tu mascota.
+- Si tu mascota lo necesita, espolvoréalos con calcio y vitaminas antes de servirlos.
+- Sirve pocos y ve sumando: es mejor que se los coma todos a que sobren.
+- Retira los grillos que tu mascota no se coma: uno suelto puede molestarla o mordisquearla mientras duerme.
+
+**¿Para quién es?** Tarántula (juveniles grandes y adultas); Amblipígido (adultos); Mantis (adultas de especies grandes); Camaleón (juveniles grandes y adultos); Gecko diurno (adultos).
+
+**¿Sabías que…?** Solo los machos cantan: frotan una ala contra la otra para hacer su “cri, cri”.
+
+**El error más común:** Abrir la cajita fuera de una tina: los grillos saltan y se escapan por toda la casa.
+
+**¿Se acabaron tus grillos?** Resurte en nuestra tienda de Mercado Libre: paquete de 50 o de 100, cada uno con 10% extra.
 
 ## Las 10 mascotas
 

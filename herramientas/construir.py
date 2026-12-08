@@ -68,7 +68,7 @@ def ffmpeg():
 def preparar_videos(datos):
     """Copia cada video a sitio/ con inicio rápido (faststart) y saca su portada."""
     exe = ffmpeg()
-    for m in datos["mascotas"]:
+    for m in datos["mascotas"] + datos["guiasAntojitos"]:
         v = m.get("video")
         if not v:
             continue
@@ -165,7 +165,8 @@ def construir_md(datos):
     a("| **Botón** | **A dónde manda en Mercado Libre** |")
     a("|---|---|")
     nombres = {"tienda": "Tienda (todos los productos)", "melanogaster": "Mosca melanogaster",
-               "funebris": "Mosca funebris", "grillo": "Grillo juvenil", "mangle": "Tronco de mangle",
+               "funebris": "Mosca funebris", "grillo": "Grillo juvenil (50 piezas)",
+               "grillo-100": "Grillo juvenil (100 piezas)", "mangle": "Tronco de mangle",
                "manzanita": "Tronco de manzanita", "nano-cubo": "Mini cubo terrario"}
     for clave, url in ml.items():
         a(f"| {nombres.get(clave, clave)} | `{url.split('?')[0]}` |")
@@ -174,7 +175,8 @@ def construir_md(datos):
     a("")
     a("### Portada")
     h = datos["hero"]
-    a(f"- **Etiqueta:** {h['etiqueta']}")
+    a(f"- **Etiqueta:** {h['etiqueta']} (botón: al tocarlo abre las guías de " +
+      ", ".join(g["nombre"].lower() for g in datos["guiasAntojitos"]) + ")")
     a(f"- **Título:** {h['titulo']}")
     a(f"- **Texto:** {h['subtitulo']}")
     a(f"- **Botones:** {h['boton']} · {h['boton2']}")
@@ -212,9 +214,9 @@ def construir_md(datos):
     for t in datos["avisos"]:
         a(f"- **Al pie de la página:** {t}")
     a("")
-    a("## Guías de las moscas")
+    a("## Guías de los antojitos")
     s = datos["servir"]
-    for g in datos["guiasMoscas"]:
+    for g in datos["guiasAntojitos"]:
         a("")
         a(f"### {g['nombre']}")
         a(f"*{g['cientifico']}*")
@@ -226,12 +228,15 @@ def construir_md(datos):
         for f in g["ficha"]:
             a(f"| {f['etiqueta']} | {f['valor']} |")
         a("")
-        a("**Cómo cuidar tu vaso**")
+        if g.get("video"):
+            a(f"**Video:** {g['video']['titulo']} (archivo `{g['video']['_origen']}`)")
+            a("")
+        a(f"**{g.get('tituloCuidados', 'Cómo cuidar tu vaso')}**")
         for c in g["cuidados"]:
             a(f"- {c}")
         a("")
-        a(f"**{s['titulo']}**")
-        for i, p in enumerate(s["pasos"], 1):
+        a(f"**{g.get('tituloPasos', s['titulo'])}**")
+        for i, p in enumerate(g.get("pasos", s["pasos"]), 1):
             a(f"{i}. **{p['titulo']}.** {p['texto']}")
         for t in g["manejoTips"]:
             a(f"- {t}")
@@ -243,6 +248,9 @@ def construir_md(datos):
         a(f"**¿Sabías que…?** {g['dato']}")
         a("")
         a(f"**El error más común:** {g['error']}")
+        if g.get("ctaTitulo"):
+            a("")
+            a(f"**{g['ctaTitulo']}** {g.get('ctaTexto', '')}")
     a("")
     a("## Las 10 mascotas")
     for n, m in enumerate(datos["mascotas"], 1):

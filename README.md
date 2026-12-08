@@ -5,7 +5,8 @@
 Guía web de cuidados para los clientes de CAPUCHINOCUCARACHINO. El cliente escanea un QR y llega a una página hecha para celular con:
 
 - **10 guías de mascotas** que comen mosca de la fruta: rana dardo, tritón, araña saltarina, tarántula, amblipígido, mantis, camaleón, gecko diurno, anolis y pez betta.
-- **2 guías de las moscas** que vendemos: *Drosophila melanogaster* y *Drosophila funebris* (cómo cuidar el vaso y cómo servirlas).
+- **3 guías de los antojitos** que vendemos: *Drosophila melanogaster*, *Drosophila funebris* (cómo cuidar el vaso y cómo servirlas) y grillo juvenil (cómo desempacarlos, con video, y cómo guardar los que sobran). El botón amarillo "Guía de cuidados" de la portada abre un menú con las tres.
+- El grillo se vende en paquete de 50 y de 100 piezas (cada uno con 10% extra): cada uno tiene su enlace en `config.mercadoLibre` (`grillo` y `grillo-100`) y en el antojito se listan en `compras`.
 - Una comparación entre las dos moscas, los productos para su hogar y un teléfono para dudas o quejas.
 
 Para comprar, cada botón lleva a la publicación que corresponde en Mercado Libre. La página **no** toma pedidos ni guarda datos de los clientes.
@@ -66,7 +67,7 @@ Todo está en `fuente/contenido.json`. Algunos ejemplos:
 | Teléfonos | `config.telefonos` |
 | Enlaces de Mercado Libre | `config.mercadoLibre` (uno por producto y `tienda`) |
 | Ficha, menú, casa o dato curioso de una mascota | `mascotas` → la mascota por su `id` |
-| Guía de una mosca | `guiasMoscas` |
+| Guía de una mosca o del grillo (pasos, video, botones de compra) | `guiasAntojitos` |
 | Tabla melanogaster vs. funebris | `antojitos.comparacion` |
 | Productos de "Arma su hogar" | `productos.lista` |
 | Aviso del veterinario y avisos del pie | `avisoCuidados` y `avisos` |
@@ -106,7 +107,7 @@ La dirección no cambia, así que **el QR impreso sigue sirviendo**.
 1. Dibuja su ilustración en `fuente/ilustraciones/<id>.svg` (viewBox `0 0 200 200`, contorno `#2A1810`, el mismo estilo que las demás).
 2. Copia una mascota en `contenido.json` → `mascotas`, cámbiale el `id` (el mismo nombre que el `.svg`) y llena sus datos.
 3. En `antojitos` de esa mascota indica qué le das: `melanogaster`, `funebris` o `grillo`.
-4. Construye. La mascota aparece en la lista, en los filtros y en "¿Para quién es?" de cada mosca.
+4. Construye. La mascota aparece en la lista, en los filtros y en "¿Para quién es?" de cada antojito.
 
 ### Un producto (por ejemplo, las hojas de almendro cuando estén publicadas)
 

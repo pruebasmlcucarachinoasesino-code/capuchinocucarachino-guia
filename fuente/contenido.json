@@ -6,6 +6,7 @@
       "melanogaster": "https://www.mercadolibre.com.mx/mosca-de-la-fruta-sin-alas-alimento-vivo-reptiles-anfibios/up/MLMU5697246952?pdp_filters=seller_id%3A3702179334",
       "funebris": "https://www.mercadolibre.com.mx/alimento-vivo-mosca-de-fruta-grande-funebris/up/MLMU5984336539?pdp_filters=seller_id%3A3702179334",
       "grillo": "https://www.mercadolibre.com.mx/grillo-vivo-juvenil-34-50-piezas-alimento-de-reptiles/up/MLMU6041730196?pdp_filters=seller_id%3A3702179334",
+      "grillo-100": "https://www.mercadolibre.com.mx/grillo-vivo-juvenil-34--100-piezas--alimento-de-reptiles/up/MLMU6201787138?pdp_filters=seller_id%3A3702179334",
       "mangle": "https://www.mercadolibre.com.mx/tronco-de-mangle-altura-15-cm-sin-curar/up/MLMU5956258156?pdp_filters=seller_id%3A3702179334",
       "manzanita": "https://www.mercadolibre.com.mx/tronco-manzanita-para-acuario-sin-curar/up/MLMU5900628435?pdp_filters=seller_id%3A3702179334",
       "nano-cubo": "https://www.mercadolibre.com.mx/mini-cubo-terrario-para-insectos-aranas-ninfas-6x65x65-cm/up/MLMU5955873072?pdp_filters=seller_id%3A3702179334"
@@ -17,14 +18,15 @@
   },
   "hero": {
     "etiqueta": "Guía de cuidados",
+    "menuGuias": "¿De cuál antojito quieres la guía?",
     "titulo": "¿Quién se come tus antojitos?",
     "subtitulo": "Elige a tu mascota y descubre cómo cuidarla, qué antojito darle y datos que te van a sorprender.",
     "boton": "Elegir mi mascota",
-    "boton2": "Conoce las moscas"
+    "boton2": "Conoce los antojitos"
   },
   "antojitos": {
     "titulo": "Conoce tus antojitos",
-    "subtitulo": "Dos tamaños de mosca de la fruta, las dos de alas cortas: no vuelan. Así cada mascota come a su medida.",
+    "subtitulo": "Dos tamaños de mosca de la fruta (las dos de alas cortas: no vuelan) y grillos para los más grandes. Así cada mascota come a su medida.",
     "lista": [
       {
         "id": "melanogaster",
@@ -50,7 +52,12 @@
         "id": "grillo",
         "nombre": "Grillo juvenil",
         "apodo": "Para los grandes",
-        "resumen": "50 grillos domésticos de 1.5 a 2 cm para reptiles, ranas grandes, tarántulas y mantis adultas. Espolvoréalos con calcio y vitaminas antes de servirlos.",
+        "resumen": "Grillos domésticos de 1.5 a 2 cm para reptiles, ranas grandes, tarántulas y mantis adultas. Elige paquete de 50 o de 100: cada uno trae 10% extra por si alguno no aguanta el viaje.",
+        "guia": "grillo-juvenil",
+        "compras": [
+          { "id": "grillo", "texto": "50 grillos" },
+          { "id": "grillo-100", "texto": "100 grillos" }
+        ],
         "ilustracion": "grillo",
         "fondo": "#F8E3CF"
       }
@@ -77,7 +84,7 @@
       { "icono": "plato", "titulo": "¡A comer!", "texto": "Sírvelas cerca de tu mascota y cierra bien tu vaso." }
     ]
   },
-  "guiasMoscas": [
+  "guiasAntojitos": [
     {
       "id": "mosca-melanogaster",
       "antojito": "melanogaster",
@@ -92,12 +99,21 @@
         { "icono": "vaso", "etiqueta": "Cada vaso trae", "valor": "70 a 100 moscas" },
         { "icono": "corazon", "etiqueta": "Ideal para", "valor": "Crías y mascotas chiquitas" }
       ],
+      "video": {
+        "archivo": "videos/melanogaster-desempaque.mp4",
+        "poster": "videos/melanogaster-desempaque.jpg",
+        "titulo": "Guía rápida: qué hacer cuando llegan tus moscas melanogaster. Dale play.",
+        "_origen": "fuente/videos/melanogaster-desempaque.mp4"
+      },
       "cuidados": [
-        "Cada vaso trae alrededor de 70 a 100 moscas, y sus larvas (los gusanitos de la papilla) siguen dando moscas nuevas.",
+        "Recoge tu paquete en cuanto llegue y saca los vasos de la caja lo antes posible: el frío o el calor de la paquetería les hace daño.",
+        "Quítale el plástico a la tapa (solo el plástico: la tapa se queda puesta). Así respiran por el filtro blanco.",
+        "Después, déjalas tranquilas: ellas comen, se reproducen y ponen huevecillos en la papilla.",
         "Guárdalo a temperatura ambiente, entre 20 y 25 °C, lejos del sol directo. Ni refri ni junto a algo caliente.",
-        "No tapes la tapa microperforada: deja pasar el aire y evita que se escapen.",
         "El material de adentro es para que suban y descansen: no lo saques.",
-        "Recoge tu paquete en cuanto llegue: el frío o el calor de la paquetería le hacen daño.",
+        "Cada vaso trae alrededor de 70 a 100 moscas. Si vienen algunas muertas, es normal: viven poco y lo importante es la papilla, que ya trae huevecillos de donde saldrán moscas nuevas.",
+        "El vaso dura hasta 2 meses, y en algunos casos hasta 3. Cada día se verá menos bonito: es normal, ahí nacen, se reproducen y mueren.",
+        "¿Llegó en mal estado? Mándanos fotos de cómo llegaron tus vasos por WhatsApp o por Mercado Libre.",
         "Cuando ya no salgan moscas nuevas y la papilla se vea seca o con hongo, es hora de resurtir."
       ],
       "manejoTips": [
@@ -122,12 +138,21 @@
         { "icono": "vaso", "etiqueta": "Cada vaso trae", "valor": "70 a 100 moscas" },
         { "icono": "corazon", "etiqueta": "Ideal para", "valor": "Juveniles y adultos" }
       ],
+      "video": {
+        "archivo": "videos/funebris-desempaque.mp4",
+        "poster": "videos/funebris-desempaque.jpg",
+        "titulo": "Guía rápida: qué hacer cuando llegan tus moscas funebris. Dale play.",
+        "_origen": "fuente/videos/funebris-desempaque.mp4"
+      },
       "cuidados": [
-        "Cada vaso trae alrededor de 70 a 100 moscas, y sus larvas (los gusanitos de la papilla) siguen dando moscas nuevas.",
+        "Recoge tu paquete en cuanto llegue y saca los vasos de la caja lo antes posible: el frío o el calor de la paquetería les hace daño.",
+        "Quítale el plástico a la tapa (solo el plástico: la tapa se queda puesta). Así respiran por el filtro blanco.",
+        "Después, déjalas tranquilas: ellas comen, se reproducen y ponen huevecillos en la papilla.",
         "Guárdalo a temperatura ambiente, entre 20 y 25 °C, lejos del sol directo. Ni refri ni junto a algo caliente.",
-        "No tapes la tapa microperforada: deja pasar el aire y evita que se escapen.",
         "El material de adentro es para que suban y descansen: no lo saques.",
-        "Recoge tu paquete en cuanto llegue: el frío o el calor de la paquetería le hacen daño.",
+        "Cada vaso trae alrededor de 70 a 100 moscas. Si vienen algunas muertas, es normal: viven poco y lo importante es la papilla, que ya trae huevecillos de donde saldrán moscas nuevas.",
+        "El vaso dura hasta 2 meses, y en algunos casos hasta 3. Cada día se verá menos bonito: es normal, ahí nacen, se reproducen y mueren.",
+        "¿Llegó en mal estado? Mándanos fotos de cómo llegaron tus vasos por WhatsApp o por Mercado Libre.",
         "Cuando ya no salgan moscas nuevas y la papilla se vea seca o con hongo, es hora de resurtir."
       ],
       "manejoTips": [
@@ -137,6 +162,52 @@
       ],
       "dato": "Su nombre viene del latín funebris, que significa “fúnebre”, por su color más oscuro.",
       "error": "Dársela a una cría muy chiquita: si la mosca es más grande que su cabeza, no se la puede comer."
+    },
+    {
+      "id": "grillo-juvenil",
+      "antojito": "grillo",
+      "nombre": "Grillo juvenil",
+      "cientifico": "Grillo doméstico, talla 3/4",
+      "grupo": "Antojito",
+      "fondo": "#F8E3CF",
+      "gancho": "Saltarín y crujiente: el antojito de los más grandes.",
+      "ficha": [
+        { "icono": "regla", "etiqueta": "Tamaño", "valor": "1.5–2 cm" },
+        { "icono": "salto", "etiqueta": "¿Salta?", "valor": "¡Sí, y mucho!" },
+        { "icono": "caja", "etiqueta": "Paquetes", "valor": "50 o 100 grillos, + 10% extra" },
+        { "icono": "corazon", "etiqueta": "Ideal para", "valor": "Reptiles, ranas grandes, tarántulas y mantis" }
+      ],
+      "video": {
+        "archivo": "videos/grillo-desempaque.mp4",
+        "poster": "videos/grillo-desempaque.jpg",
+        "titulo": "Guía rápida: cómo desempacar tus grillos sin que se escapen. Dale play.",
+        "_origen": "fuente/videos/grillo-desempaque.mp4"
+      },
+      "tituloPasos": "Cómo desempacarlos",
+      "pasos": [
+        { "icono": "caja", "titulo": "Abre la caja", "texto": "Adentro viene la cajita de tus grillos. No la abras todavía: ¡saltan!" },
+        { "icono": "tina", "titulo": "A la tina", "texto": "Métela en una tina o cubeta de plástico de al menos 15 cm de alto. Que no sea de cartón: lo escalan." },
+        { "icono": "abrir", "titulo": "Ábrela adentro", "texto": "Abre la cajita dentro de la tina y agita el cartón de huevo para que bajen." },
+        { "icono": "terrario", "titulo": "¡A comer!", "texto": "Pasa unos grillos al terrario de tu mascota." }
+      ],
+      "manejoTips": [
+        "Si tu mascota lo necesita, espolvoréalos con calcio y vitaminas antes de servirlos.",
+        "Sirve pocos y ve sumando: es mejor que se los coma todos a que sobren.",
+        "Retira los grillos que tu mascota no se coma: uno suelto puede molestarla o mordisquearla mientras duerme."
+      ],
+      "tituloCuidados": "¿Te sobraron? Guárdalos así",
+      "cuidados": [
+        "Pásalos a un vaso o recipiente con hoyitos en la tapa para que se ventilen.",
+        "Ponles cartón de huevo para que se escondan: puede ser el de su caja.",
+        "Dales trocitos de zanahoria; si se los acaban, pon más.",
+        "Guárdalos en un lugar fresco, lejos del sol directo.",
+        "Recoge tu paquete en cuanto llegue: el frío o el calor de la paquetería les hace daño.",
+        "Cada paquete trae 10% extra para compensar los que no aguanten el viaje."
+      ],
+      "dato": "Solo los machos cantan: frotan una ala contra la otra para hacer su “cri, cri”.",
+      "error": "Abrir la cajita fuera de una tina: los grillos saltan y se escapan por toda la casa.",
+      "ctaTitulo": "¿Se acabaron tus grillos?",
+      "ctaTexto": "Resurte en nuestra tienda de Mercado Libre: paquete de 50 o de 100, cada uno con 10% extra."
     }
   ],
   "productos": {
@@ -151,7 +222,7 @@
   },
   "contacto": {
     "titulo": "¿Dudas o quejas?",
-    "texto": "Llámanos y con gusto te ayudamos.",
+    "texto": "Llámanos o escríbenos por WhatsApp y con gusto te ayudamos. Si tu pedido llegó en mal estado, mándanos fotos.",
     "enLinea": "Solo vendemos en línea, por Mercado Libre."
   },
   "avisoCuidados": "Estos son cuidados básicos y generales: cada especie y cada animal es distinto. Para su salud, siempre te recomendamos acudir a un veterinario de animales exóticos.",

@@ -29,7 +29,7 @@
   };
   function buscar(lista, id) { return (lista || []).filter(function (x) { return x.id === id; })[0]; }
   function mascota(id) { return buscar(D.mascotas, id); }
-  function guia(id) { return buscar(D.guiasMoscas, id); }
+  function guia(id) { return buscar(D.guiasAntojitos, id); }
   function antojito(id) { return buscar(D.antojitos.lista, id); }
   function producto(id) { return buscar(D.productos.lista, id); }
 
@@ -53,11 +53,15 @@
     escudo: '<path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6Z"/><path d="m9 12 2 2 4-4"/>',
     ala: '<path d="M3 19C5 10 11 5 21 4c-1 9-7 14-15 16"/><path d="M7 17c3-4 7-7 11-9"/>',
     corazon: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/>',
+    chat: '<path d="M4 20l1.4-4A8 8 0 1 1 8.5 19Z"/><path d="M9 10h6M9 13.5h4"/>',
     tel: '<path d="M6.6 3.5h3l1.6 4.2-2 1.3a11.5 11.5 0 0 0 5.8 5.8l1.3-2 4.2 1.6v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/>',
     tienda: '<path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>',
     video: '<rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="m16 10.5 5-3v9l-5-3"/>',
     libro: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/>',
     vaso: '<path d="M6 4h12l-1.6 16H7.6L6 4Z"/><path d="M6.4 8.5h11.2"/>',
+    salto: '<path d="M3 19c2-8 6-12 9-12s7 4 9 12"/><path d="m17 15 4 4 1-5"/>',
+    caja: '<path d="M3 8l9-4 9 4v9l-9 4-9-4Z"/><path d="M3 8l9 4 9-4M12 12v9"/>',
+    abajo: '<path d="M5 9l7 7 7-7"/>',
     estetoscopio: '<path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M10 12v2.5a5 5 0 0 0 10 0V13"/><circle cx="20" cy="11" r="2"/>'
   };
   function ico(n) {
@@ -72,6 +76,10 @@
     polvo: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 18h16v20a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4Z" fill="#FFF7EC" stroke="#2A1810" stroke-width="3" stroke-linejoin="round"/><path d="M17 18c0-6 3-10 7-10s7 4 7 10Z" fill="#FF6B3D" stroke="#2A1810" stroke-width="3" stroke-linejoin="round"/><g fill="#2A1810"><circle cx="21" cy="14" r="1.3"/><circle cx="27" cy="14" r="1.3"/><circle cx="24" cy="11" r="1.3"/></g><g fill="#C98A4B"><circle cx="38" cy="10" r="1.8"/><circle cx="41" cy="16" r="1.5"/><circle cx="36" cy="18" r="1.3"/></g></svg>',
     plato: '<svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="34" rx="18" ry="7" fill="#FFF7EC" stroke="#2A1810" stroke-width="3"/><ellipse cx="24" cy="33" rx="10" ry="3.5" fill="#F4E6D4"/><ellipse cx="20" cy="18" rx="3.6" ry="2.4" fill="#FFF7EC" stroke="#2A1810" stroke-width="1.8"/><ellipse cx="22" cy="23" rx="5" ry="3.4" fill="#6B3F26" stroke="#2A1810" stroke-width="2"/><circle cx="28" cy="22" r="3" fill="#C9643B" stroke="#2A1810" stroke-width="2"/><path d="M37 6l1.5 3 3 1.5-3 1.5L37 15l-1.5-3-3-1.5 3-1.5Z" fill="#FFC53D" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/></svg>'
   };
+  PASOS_ICO.caja = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 18h36v22a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2Z" fill="#E7B98A" stroke="#2A1810" stroke-width="3" stroke-linejoin="round"/><path d="M6 18 2 9h18l4 9M42 18l4-9H28l-4 9" fill="#F4D2AE" stroke="#2A1810" stroke-width="3" stroke-linejoin="round"/><rect x="15" y="24" width="18" height="10" rx="2" fill="#FFF7EC" stroke="#2A1810" stroke-width="2.5"/><g fill="#6B3F26"><circle cx="20" cy="29" r="1.5"/><circle cx="24" cy="29" r="1.5"/><circle cx="28" cy="29" r="1.5"/></g></svg>';
+  PASOS_ICO.tina = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 14h38l-3 26a3 3 0 0 1-3 2H11a3 3 0 0 1-3-2Z" fill="#D9F3F1" stroke="#2A1810" stroke-width="3" stroke-linejoin="round"/><rect x="15" y="26" width="18" height="12" rx="2" fill="#E7B98A" stroke="#2A1810" stroke-width="2.5"/><path d="M44 14v12" stroke="#FF6B3D" stroke-width="3" stroke-linecap="round"/><path d="M41 14h6M41 26h6" stroke="#FF6B3D" stroke-width="2.5" stroke-linecap="round"/></svg>';
+  PASOS_ICO.abrir = '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 18h38l-3 22a3 3 0 0 1-3 2H11a3 3 0 0 1-3-2Z" fill="#D9F3F1" stroke="#2A1810" stroke-width="3" stroke-linejoin="round"/><rect x="16" y="28" width="16" height="10" rx="2" fill="#E7B98A" stroke="#2A1810" stroke-width="2.5"/><path d="M16 28l4-12h16l-4 12" fill="#F4D2AE" stroke="#2A1810" stroke-width="2.5" stroke-linejoin="round"/><g stroke="#2A1810" stroke-width="2" stroke-linecap="round"><path d="M10 34l3-3M38 33l-3-3M12 26l2 2"/></g><g fill="#6B3F26"><ellipse cx="13" cy="37" rx="2.5" ry="1.5"/><ellipse cx="36" cy="37" rx="2.5" ry="1.5"/></g></svg>';
+  PASOS_ICO.terrario = '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="12" width="38" height="30" rx="3" fill="#D9F3F1" stroke="#2A1810" stroke-width="3"/><path d="M5 12h38" stroke="#2A1810" stroke-width="5"/><path d="M7 40v-5c6-3 12-3 18 0s12 3 16 0v5Z" fill="#9A6A45"/><path d="M12 34c3-8 8-12 14-14" fill="none" stroke="#6B3F26" stroke-width="3" stroke-linecap="round"/><ellipse cx="30" cy="31" rx="5" ry="2.4" fill="#C9643B" stroke="#2A1810" stroke-width="2"/><path d="M34 30l4-4M27 31l-2 3M32 32l2 3" stroke="#2A1810" stroke-width="1.8" stroke-linecap="round"/><path d="M36 4l1.5 3 3 1.5-3 1.5L36 13l-1.5-3-3-1.5 3-1.5Z" fill="#FFC53D" stroke="#2A1810" stroke-width="1.8" stroke-linejoin="round"/></svg>';
   var PROD_ICO = {
     manzanita: '<svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke-linecap="round"><path d="M6 40c8-6 12-12 16-20m0 0c2-6 6-10 12-12M22 20c6 0 12 2 16 8M14 32c-4-2-6-6-6-10" stroke="#2A1810" stroke-width="7"/><path d="M6 40c8-6 12-12 16-20m0 0c2-6 6-10 12-12M22 20c6 0 12 2 16 8M14 32c-4-2-6-6-6-10" stroke="#C9643B" stroke-width="3.5"/></g></svg>',
     mangle: '<svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke-linecap="round"><path d="M24 8v16m0 0c-6 4-10 10-12 18m12-18c6 4 10 10 12 18M24 24v18M24 15c-4-2-8-2-12 0" stroke="#2A1810" stroke-width="7"/><path d="M24 8v16m0 0c-6 4-10 10-12 18m12-18c6 4 10 10 12 18M24 24v18M24 15c-4-2-8-2-12 0" stroke="#9A6A45" stroke-width="3.5"/></g><path d="M28 10c4-4 10-4 12 0-4 3-8 3-12 0Z" fill="#8BD346" stroke="#2A1810" stroke-width="2.5" stroke-linejoin="round"/></svg>',
@@ -95,9 +103,18 @@
     if (!url) return '';
     return '<a class="btn ' + (clase || '') + '" href="' + esc(url) + '" target="_blank" rel="noopener">' + ico('tienda') + esc(texto) + '</a>';
   }
+  /* botones de compra de un antojito (el grillo tiene dos paquetes) */
+  function opcionesCompra(a) { return a.compras || [{ id: a.id, texto: a.nombre }]; }
+  function botonesCompra(a, clasePrimero, claseResto, prefijo) {
+    return opcionesCompra(a).map(function (c, j) {
+      return enlaceML(c.id, (prefijo || '') + c.texto, j === 0 ? clasePrimero : claseResto);
+    }).join('');
+  }
+  function iconoAntojito(a) { return a.id === 'grillo' ? '<span aria-hidden="true">🦗</span>' : MOSCA.replace('<svg ', '<svg class="chip__mosca" '); }
   function soloDigitos(n) { return String(n).replace(/\D/g, ''); }
   function telBonito(n) { n = soloDigitos(n); return n.length === 10 ? n.slice(0, 2) + ' ' + n.slice(2, 6) + ' ' + n.slice(6) : n; }
   function telHref(n) { return 'tel:+52' + soloDigitos(n); }
+  function waHref(n) { return 'https://wa.me/52' + soloDigitos(n); }
   var TELS = (CFG.telefonos || []).filter(function (t) { return soloDigitos(t).length >= 8; });
 
   /* ---------- avisos breves ---------- */
@@ -115,8 +132,8 @@
 
   function tarjetaAntojito(a, horizontal) {
     var acciones = '';
-    if (a.guia) acciones += '<a class="btn btn--miel btn--chico" href="#/' + a.guia + '">' + ico('libro') + 'Ver su guía</a>';
-    acciones += enlaceML(a.id, 'Comprar', 'btn--antojito btn--chico');
+    if (a.guia) acciones += '<a class="btn btn--miel btn--chico' + (a.compras ? ' btn--completo' : '') + '" href="#/' + a.guia + '">' + ico('libro') + 'Ver su guía</a>';
+    acciones += a.compras ? botonesCompra(a, 'btn--antojito btn--chico', 'btn--antojito btn--chico') : enlaceML(a.id, 'Comprar', 'btn--antojito btn--chico');
     return '<article class="antojito aparece' + (horizontal ? ' antojito--ancho' : '') + '">' +
       '<div class="antojito__arte" style="background:' + a.fondo + '"><img src="' + URI[a.ilustracion] + '" alt="Ilustración de ' + esc(a.nombre) + '"></div>' +
       '<div class="antojito__info"><span class="chip">' + esc(a.apodo) + '</span><h3>' + esc(a.nombre) + '</h3>' +
@@ -127,7 +144,11 @@
   }
 
   function pintarFijos() {
-    $('#hero-etiqueta').innerHTML = MOSCA + esc(D.hero.etiqueta);
+    $('#hero-etiqueta').innerHTML = MOSCA + esc(D.hero.etiqueta) + '<span class="hero__flecha">' + ico('abajo') + '</span>';
+    $('#hero-guias').innerHTML = '<p>' + esc(D.hero.menuGuias || 'Guías de cuidados') + '</p>' + D.guiasAntojitos.map(function (g) {
+      var a = antojito(g.antojito);
+      return '<a class="hero-guia" href="#/' + g.id + '"><img src="' + URI[a.ilustracion] + '" alt="" style="background:' + a.fondo + '"><span><strong>' + esc(g.nombre) + '</strong><small>' + esc(a.apodo) + '</small></span><span class="flecha">' + ico('der') + '</span></a>';
+    }).join('');
     $('#hero-titulo').innerHTML = esc(D.hero.titulo).replace('antojitos', '<em>antojitos</em>');
     $('#hero-sub').textContent = D.hero.subtitulo;
     $('#hero-boton').textContent = D.hero.boton;
@@ -154,8 +175,8 @@
       C.filas.map(function (f) {
         return '<div class="comparacion__fila"><small>' + esc(f.tema) + '</small><p>' + esc(f.melanogaster) + '</p><p>' + esc(f.funebris) + '</p></div>';
       }).join('') + '</div>' +
-      '<p class="tip regla aparece">' + ico('foco') + '<span>' + esc(C.regla) + '</span></p>' +
-      A.lista.filter(function (a) { return !a.guia; }).map(function (a) { return tarjetaAntojito(a, true); }).join('');
+      A.lista.filter(function (a) { return a.id !== 'melanogaster' && a.id !== 'funebris'; }).map(function (a) { return tarjetaAntojito(a, true); }).join('') +
+      '<p class="tip regla aparece">' + ico('foco') + '<span>' + esc(C.regla) + '</span></p>';
 
     /* productos para su hogar */
     $('#hogar-titulo').textContent = D.productos.titulo;
@@ -170,7 +191,9 @@
     $('#contacto-caja').innerHTML =
       '<div><h2>' + esc(K.titulo) + '</h2><p>' + esc(K.texto) + '</p></div>' +
       '<div class="contacto__tels">' + TELS.map(function (t) {
-        return '<a class="btn btn--hoja" href="' + telHref(t) + '">' + ico('tel') + telBonito(t) + '</a>';
+        return '<div class="contacto__linea-tel"><strong>' + telBonito(t) + '</strong>' +
+          '<a class="btn btn--hoja" href="' + telHref(t) + '" aria-label="Llamar al ' + telBonito(t) + '">' + ico('tel') + 'Llamar</a>' +
+          '<a class="btn btn--whats" href="' + waHref(t) + '" target="_blank" rel="noopener" aria-label="WhatsApp al ' + telBonito(t) + '">' + ico('chat') + 'WhatsApp</a></div>';
       }).join('') + '</div>' +
       '<p class="contacto__linea">' + ico('tienda') + '<span>' + esc(K.enLinea) + (ML.tienda ? ' <a href="' + esc(ML.tienda) + '" target="_blank" rel="noopener">Ver nuestra tienda</a>' : '') + '</span></p>';
 
@@ -178,7 +201,7 @@
     $('#pie-slogan').textContent = D.marca.slogan;
     var redes = [];
     if (ML.tienda) redes.push('<a href="' + esc(ML.tienda) + '" target="_blank" rel="noopener">Nuestra tienda en Mercado Libre</a>');
-    TELS.forEach(function (t) { redes.push('<a href="' + telHref(t) + '">Tel. ' + telBonito(t) + '</a>'); });
+    TELS.forEach(function (t) { redes.push('<a href="' + telHref(t) + '">Tel. ' + telBonito(t) + '</a>'); redes.push('<a href="' + waHref(t) + '" target="_blank" rel="noopener">WhatsApp ' + telBonito(t) + '</a>'); });
     if (CFG.instagram) redes.push('<a href="' + esc(CFG.instagram) + '" target="_blank" rel="noopener">Instagram</a>');
     if (CFG.facebook) redes.push('<a href="' + esc(CFG.facebook) + '" target="_blank" rel="noopener">Facebook</a>');
     $('#pie-redes').innerHTML = redes.join('');
@@ -247,6 +270,11 @@
   function avisoVeterinario() {
     return D.avisoCuidados ? '<p class="nota-veterinario">' + ico('estetoscopio') + '<span>' + esc(D.avisoCuidados) + '</span></p>' : '';
   }
+  function bloqueVideo(v, titulo) {
+    return v ? bloque(titulo, 'video', 'var(--miel)',
+      '<p>' + esc(v.titulo) + '</p><video controls playsinline preload="none" poster="' + esc(v.poster) + '"><source src="' + esc(v.archivo) + '" type="video/mp4">Tu navegador no puede reproducir este video.</video>',
+      'bloque--video') : '';
+  }
   function lista(items) { return '<ul>' + items.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('') + '</ul>'; }
   function sorpresa(dato) {
     return '<button class="sorpresa" data-accion="sorpresa" aria-expanded="false">' +
@@ -284,14 +312,10 @@
       }).join('') + '</div></div>' +
       '<p class="tip">' + ico('foco') + '<span>' + esc(m.menu.tip) + '</span></p>';
 
-    var video = m.video
-      ? bloque('Mírala en acción', 'video', 'var(--miel)',
-        '<p>' + esc(m.video.titulo) + '</p><video controls playsinline preload="none" poster="' + esc(m.video.poster) + '"><source src="' + esc(m.video.archivo) + '" type="video/mp4">Tu navegador no puede reproducir este video.</video>',
-        'bloque--video')
-      : '';
+    var video = bloqueVideo(m.video, 'Mírala en acción');
 
     var compras = recs.map(function (r, j) {
-      return enlaceML(r.a.id, r.a.nombre, j === 0 ? 'btn--antojito' : 'btn--claro');
+      return botonesCompra(r.a, j === 0 ? 'btn--antojito' : 'btn--claro', 'btn--claro');
     }).join('');
 
     var prods = (m.productos || []).map(function (pid) {
@@ -330,17 +354,19 @@
       '</div></div></div>';
   }
 
-  /* ---------- guía de una mosca ---------- */
-  function pintarGuiaMosca(id) {
+  /* ---------- guía de un antojito (moscas y grillo) ---------- */
+  function pintarGuiaAntojito(id) {
     var g = guia(id);
     var a = antojito(g.antojito);
-    var otra = D.guiasMoscas.filter(function (x) { return x.id !== id; })[0];
-    var otraA = otra ? antojito(otra.antojito) : null;
+    var G = D.guiasAntojitos;
+    var otra = G[(G.indexOf(g) + 1) % G.length];
+    var otraA = otra !== g ? antojito(otra.antojito) : null;
+    var esMosca = !g.pasos;
     var para = D.mascotas.map(function (m) {
       var r = (m.antojitos || []).filter(function (x) { return x.id === g.antojito; })[0];
       return r ? '<a class="para" href="#/' + m.id + '"><img src="' + URI[m.id] + '" alt="" style="background:' + m.fondo + '"><span><strong>' + esc(m.nombre) + '</strong><small>' + esc(r.para) + '</small></span></a>' : '';
     }).join('');
-    var pasos = '<div class="pasos">' + D.servir.pasos.map(function (p, k) {
+    var pasos = '<div class="pasos">' + (g.pasos || D.servir.pasos).map(function (p, k) {
       return '<article class="paso"><span class="paso__num" aria-hidden="true">' + (k + 1) + '</span><div class="paso__icono">' + PASOS_ICO[p.icono] + '</div><h3>' + esc(p.titulo) + '</h3><p>' + esc(p.texto) + '</p></article>';
     }).join('') + '</div>';
     var tienda = ML.tienda ? '<a class="btn btn--claro" href="' + esc(ML.tienda) + '" target="_blank" rel="noopener">' + ico('tienda') + 'Ver toda la tienda</a>' : '';
@@ -350,23 +376,25 @@
       cabeceraGuia({ volver: '#antojitos', textoVolver: 'Todos los antojitos', estrella: false }) +
       '<div class="detalle__grid">' +
       '<div class="detalle__lado">' +
-      heroGuia(g, a.ilustracion, [MOSCA.replace('<svg ', '<svg class="chip__mosca" ') + ' ' + esc(g.grupo), esc(a.apodo)]) +
+      heroGuia(g, a.ilustracion, [iconoAntojito(a) + ' ' + esc(g.grupo), esc(a.apodo)]) +
       fichaGuia(g.ficha) +
       '</div>' +
       '<div class="detalle__contenido">' +
-      bloque('Cómo cuidar tu vaso', 'vaso', '#BDE8A1', lista(g.cuidados)) +
-      bloque(D.servir.titulo, 'mano', 'var(--miel)', pasos + '<ul class="tips-servir">' + g.manejoTips.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>') +
+      bloqueVideo(g.video, 'Míralo en video') +
+      (esMosca ? bloque('Cómo cuidar tu vaso', 'vaso', '#BDE8A1', lista(g.cuidados)) : '') +
+      bloque(g.tituloPasos || D.servir.titulo, 'mano', 'var(--miel)', pasos + '<ul class="tips-servir">' + g.manejoTips.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>') +
+      (esMosca ? '' : bloque(g.tituloCuidados || 'Cómo cuidarlos', 'vaso', '#BDE8A1', lista(g.cuidados))) +
       (para ? bloque('¿Para quién es?', 'corazon', '#FFD3C4', '<div class="para-grid">' + para + '</div>') : '') +
       sorpresa(g.dato) +
       errorComun(g.error) +
       '<section class="cta-mascota">' +
       '<img class="cta-mascota__taza" src="' + URI.isotipo + '" alt="">' +
-      '<h2>¿Se acaba tu vaso?</h2>' +
-      '<p>Resurte tu ' + esc(a.nombre.toLowerCase()) + ' en nuestra tienda de Mercado Libre.</p>' +
-      '<div class="acciones">' + enlaceML(a.id, 'Comprar ' + a.nombre.toLowerCase(), 'btn--antojito') + tienda + '</div></section>' +
+      '<h2>' + esc(g.ctaTitulo || '¿Se acaba tu vaso?') + '</h2>' +
+      '<p>' + esc(g.ctaTexto || 'Resurte tu ' + a.nombre.toLowerCase() + ' en nuestra tienda de Mercado Libre.') + '</p>' +
+      '<div class="acciones">' + (a.compras ? botonesCompra(a, 'btn--antojito', 'btn--antojito', 'Comprar ') : enlaceML(a.id, 'Comprar ' + a.nombre.toLowerCase(), 'btn--antojito')) + tienda + '</div></section>' +
       '<nav class="vecinos" aria-label="Otras guías">' +
       vecino('#mascotas', URI['rana-dardo'], mascota('rana-dardo').fondo, '← Volver', 'Las mascotas', false) +
-      (otra ? vecino('#/' + otra.id, URI[otraA.ilustracion], otra.fondo, 'Otra mosca →', otra.nombre, true) : '') +
+      (otraA ? vecino('#/' + otra.id, URI[otraA.ilustracion], otra.fondo, 'Siguiente guía →', otra.nombre, true) : '') +
       '</nav>' +
       '</div></div></div>';
   }
@@ -404,7 +432,7 @@
     if (h.indexOf('#/') === 0) {
       var id = h.slice(2);
       if (mascota(id)) { mostrarDetalle(mascota(id).nombre, function () { pintarMascota(id); }); return; }
-      if (guia(id)) { mostrarDetalle(guia(id).nombre, function () { pintarGuiaMosca(id); }); return; }
+      if (guia(id)) { mostrarDetalle(guia(id).nombre, function () { pintarGuiaAntojito(id); }); return; }
     }
     mostrarInicio(h);
   }
@@ -435,7 +463,18 @@
   }
 
   /* ---------- interacción ---------- */
+  var chipGuias = $('#hero-etiqueta');
+  var menuGuias = $('#hero-guias');
+  function menuAbierto(abrir) {
+    chipGuias.setAttribute('aria-expanded', String(abrir));
+    menuGuias.hidden = !abrir;
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !menuGuias.hidden) { menuAbierto(false); chipGuias.focus(); }
+  });
   document.addEventListener('click', function (e) {
+    if (e.target.closest('#hero-etiqueta')) { menuAbierto(menuGuias.hidden); return; }
+    if (!menuGuias.hidden && !e.target.closest('#hero-guias') || e.target.closest('.hero-guia')) menuAbierto(false);
     var f = e.target.closest('[data-filtro]');
     if (f) {
       filtro = f.getAttribute('data-filtro');
