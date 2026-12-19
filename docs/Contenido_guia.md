@@ -4,7 +4,7 @@
 
 | **Dato** | **Valor** |
 |---|---|
-| Fecha | 8 de diciembre de 2026 |
+| Fecha | 19 de diciembre de 2026 |
 | Archivo de donde sale la página | `fuente/contenido.json` |
 | Carpeta que publica Netlify | `sitio` |
 | Página publicada | https://capuchinocucarachino.netlify.app/ |
@@ -81,6 +81,26 @@ Troncos y terrarios para que tu mascota se sienta como en casa.
 
 *Las hojas de almendro se agregan aquí (y a la guía del betta) cuando estén publicadas en Mercado Libre.*
 
+### Invitación a dejar reseña
+Un grillo, una mosca o una araña saltarina (se turnan al azar, cada uno con dos animaciones) aparece mientras el cliente navega. Botón: **Dejar mi reseña** → `https://myaccount.mercadolibre.com.mx/my_purchases/list`. Ayuda: En Mercado Libre entra a Mis compras, elige tu producto y califícalo.
+
+- **Grillo:** ¡Cri, cri! ¿Ya probaron tus antojitos? Cuéntanos en una reseña en Mercado Libre… ¡y si le pones foto, mejor!
+- **Grillo:** Brinqué hasta aquí para pedirte un favor: deja tu reseña en Mercado Libre. ¡Tu opinión nos ayuda muchísimo!
+- **Grillo:** ¿Tu mascota quedó feliz? Sube su foto en tu reseña de Mercado Libre. ¡Queremos verla!
+- **Mosca:** Psst… yo no vuelo, pero tu reseña sí llega lejos. ¿Nos calificas en Mercado Libre?
+- **Mosca:** ¿Te llegamos bien? Déjanos un mensajito y una foto en tu reseña de Mercado Libre.
+- **Mosca:** Las moscas también tenemos sueños: ¡que nos dejes 5 estrellas y una foto en Mercado Libre!
+- **Araña saltarina:** ¡Salté hasta aquí para saludarte! ¿Nos dejas una reseña con foto en Mercado Libre?
+- **Araña saltarina:** Mis 8 ojos quieren ver a tu mascota comiendo. ¡Súbela en tu reseña de Mercado Libre!
+- **Araña saltarina:** Una reseña tuya ayuda a otros a cuidar a su mascota. ¿Nos cuentas qué tal en Mercado Libre?
+
+### Guías de moscas: ¿a dónde llegó tu pedido?
+Al abrir la guía de una mosca solo se ven su dibujo y la pregunta **¿A dónde llegó tu pedido?** Elige una opción y te mostramos el video y los pasos para recibir tus moscas.
+
+- **CDMX o Edomex** (Llegan listas en su vaso) → abre la guía con su video y pasos de desempaque.
+- **Otro estado** (Llegan en frasco de envío) → abre la guía con su video y pasos de desempaque.
+- Ya dentro de la guía, arriba del video: **Tu pedido llegó a:** con las dos opciones para cambiar.
+
 ### Avisos
 - **En cada ficha de mascota y bajo la lista de mascotas:** Estos son cuidados básicos y generales: cada especie y cada animal es distinto. Para su salud, siempre te recomendamos acudir a un veterinario de animales exóticos.
 - **Al pie de la página:** Esta guía da cuidados básicos y generales: cada especie y cada animal es distinto. Siempre te recomendamos acudir a un veterinario de animales exóticos.
@@ -100,15 +120,26 @@ Troncos y terrarios para que tu mascota se sienta como en casa.
 | Cada vaso trae | 70 a 100 moscas |
 | Ideal para | Crías y mascotas chiquitas |
 
-**Video:** Guía rápida: qué hacer cuando llegan tus moscas melanogaster. Dale play. (archivo `fuente/videos/melanogaster-desempaque.mp4`)
+**¿A dónde llegó tu pedido? → CDMX o Edomex: Al recibirlas**
+*Video: Guía rápida: qué hacer cuando llegan tus moscas melanogaster. Dale play. (archivo `fuente/videos/melanogaster-desempaque.mp4`)*
+1. Recoge tu paquete en cuanto llegue y saca los vasos de la caja lo antes posible: el frío o el calor de la paquetería les hace daño.
+2. Quítale el plástico a la tapa (solo el plástico: la tapa se queda puesta). Así respiran por el filtro blanco.
+3. Después, déjalas tranquilas: ellas comen, se reproducen y ponen huevecillos en la papilla.
+
+**¿A dónde llegó tu pedido? → Otro estado: Pásalas a su vaso**
+*Video: Guía rápida: cómo pasar tus moscas melanogaster del frasco de envío a su vaso. Dale play. (archivo `fuente/videos/melanogaster-otros-estados.mp4`)*
+1. Abre tu paquete en cuanto llegue y saca todo. Trae vasos para cultivo (con papilla y henequén, sin moscas) y frascos especiales de envío, donde vienen tus moscas: un frasco para cada vaso.
+2. Abre tu vaso para cultivo: quítale el plástico y la tapa.
+3. Desenrosca la tapa blanca del frasco, sin quitar la cinta roja: la cinta se queda puesta para que no se escapen.
+4. Dale golpecitos suaves al frasco para que las moscas bajen al henequén.
+5. Quita la cinta roja y pasa rápido el henequén a tu vaso para cultivo.
+6. Sacude el frasco sobre el vaso para que caigan las que quedan. ¿Se suben? Dale un golpecito al vaso contra la mesa y regresan al fondo.
+7. Tapa tu vaso y déjalas tranquilas: ellas comen, se reproducen y ponen huevecillos en la papilla.
 
 **Cómo cuidar tu vaso**
-- Recoge tu paquete en cuanto llegue y saca los vasos de la caja lo antes posible: el frío o el calor de la paquetería les hace daño.
-- Quítale el plástico a la tapa (solo el plástico: la tapa se queda puesta). Así respiran por el filtro blanco.
-- Después, déjalas tranquilas: ellas comen, se reproducen y ponen huevecillos en la papilla.
 - Guárdalo a temperatura ambiente, entre 20 y 25 °C, lejos del sol directo. Ni refri ni junto a algo caliente.
 - El material de adentro es para que suban y descansen: no lo saques.
-- Cada vaso trae alrededor de 70 a 100 moscas. Si vienen algunas muertas, es normal: viven poco y lo importante es la papilla, que ya trae huevecillos de donde saldrán moscas nuevas.
+- Cada vaso trae alrededor de 70 a 100 moscas. Si vienen algunas muertas, es normal: viven poco y lo importante es que se reproduzcan en la papilla, de donde saldrán moscas nuevas.
 - El vaso dura hasta 2 meses, y en algunos casos hasta 3. Cada día se verá menos bonito: es normal, ahí nacen, se reproducen y mueren.
 - ¿Llegó en mal estado? Mándanos fotos de cómo llegaron tus vasos por WhatsApp o por Mercado Libre.
 - Cuando ya no salgan moscas nuevas y la papilla se vea seca o con hongo, es hora de resurtir.
@@ -140,15 +171,26 @@ Troncos y terrarios para que tu mascota se sienta como en casa.
 | Cada vaso trae | 70 a 100 moscas |
 | Ideal para | Juveniles y adultos |
 
-**Video:** Guía rápida: qué hacer cuando llegan tus moscas funebris. Dale play. (archivo `fuente/videos/funebris-desempaque.mp4`)
+**¿A dónde llegó tu pedido? → CDMX o Edomex: Al recibirlas**
+*Video: Guía rápida: qué hacer cuando llegan tus moscas funebris. Dale play. (archivo `fuente/videos/funebris-desempaque.mp4`)*
+1. Recoge tu paquete en cuanto llegue y saca los vasos de la caja lo antes posible: el frío o el calor de la paquetería les hace daño.
+2. Quítale el plástico a la tapa (solo el plástico: la tapa se queda puesta). Así respiran por el filtro blanco.
+3. Después, déjalas tranquilas: ellas comen, se reproducen y ponen huevecillos en la papilla.
+
+**¿A dónde llegó tu pedido? → Otro estado: Pásalas a su vaso**
+*Video: Guía rápida: cómo pasar tus moscas funebris del frasco de envío a su vaso. Dale play. (archivo `fuente/videos/funebris-otros-estados.mp4`)*
+1. Abre tu paquete en cuanto llegue y saca todo. Trae vasos para cultivo (con papilla y henequén, sin moscas) y frascos especiales de envío, donde vienen tus moscas: un frasco para cada vaso.
+2. Abre tu vaso para cultivo: quítale el plástico y la tapa.
+3. Desenrosca la tapa blanca del frasco, sin quitar la cinta roja: la cinta se queda puesta para que no se escapen.
+4. Dale golpecitos suaves al frasco para que las moscas bajen al henequén.
+5. Quita la cinta roja y pasa rápido el henequén a tu vaso para cultivo.
+6. Sacude el frasco sobre el vaso para que caigan las que quedan. ¿Se suben? Dale un golpecito al vaso contra la mesa y regresan al fondo.
+7. Tapa tu vaso y déjalas tranquilas: ellas comen, se reproducen y ponen huevecillos en la papilla.
 
 **Cómo cuidar tu vaso**
-- Recoge tu paquete en cuanto llegue y saca los vasos de la caja lo antes posible: el frío o el calor de la paquetería les hace daño.
-- Quítale el plástico a la tapa (solo el plástico: la tapa se queda puesta). Así respiran por el filtro blanco.
-- Después, déjalas tranquilas: ellas comen, se reproducen y ponen huevecillos en la papilla.
 - Guárdalo a temperatura ambiente, entre 20 y 25 °C, lejos del sol directo. Ni refri ni junto a algo caliente.
 - El material de adentro es para que suban y descansen: no lo saques.
-- Cada vaso trae alrededor de 70 a 100 moscas. Si vienen algunas muertas, es normal: viven poco y lo importante es la papilla, que ya trae huevecillos de donde saldrán moscas nuevas.
+- Cada vaso trae alrededor de 70 a 100 moscas. Si vienen algunas muertas, es normal: viven poco y lo importante es que se reproduzcan en la papilla, de donde saldrán moscas nuevas.
 - El vaso dura hasta 2 meses, y en algunos casos hasta 3. Cada día se verá menos bonito: es normal, ahí nacen, se reproducen y mueren.
 - ¿Llegó en mal estado? Mándanos fotos de cómo llegaron tus vasos por WhatsApp o por Mercado Libre.
 - Cuando ya no salgan moscas nuevas y la papilla se vea seca o con hongo, es hora de resurtir.

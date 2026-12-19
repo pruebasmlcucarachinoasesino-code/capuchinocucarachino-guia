@@ -65,13 +65,22 @@ def ffmpeg():
         return None
 
 
+def buscar_videos(nodo):
+    """Todos los videos de contenido.json: cualquier objeto con "archivo" y "_origen"."""
+    if isinstance(nodo, dict):
+        if "archivo" in nodo and "_origen" in nodo:
+            yield nodo
+        for v in nodo.values():
+            yield from buscar_videos(v)
+    elif isinstance(nodo, list):
+        for v in nodo:
+            yield from buscar_videos(v)
+
+
 def preparar_videos(datos):
     """Copia cada video a sitio/ con inicio rápido (faststart) y saca su portada."""
     exe = ffmpeg()
-    for m in datos["mascotas"] + datos["guiasAntojitos"]:
-        v = m.get("video")
-        if not v:
-            continue
+    for v in buscar_videos(datos):
         origen = RAIZ / v["_origen"]
         destino = SITIO / v["archivo"]
         portada = SITIO / v["poster"]
@@ -208,6 +217,25 @@ def construir_md(datos):
         a("")
         a(f"*{pr['_nota']}*")
     a("")
+    rs = datos.get("resenas")
+    if rs:
+        a("### Invitación a dejar reseña")
+        a(f"Un grillo, una mosca o una araña saltarina (se turnan al azar, cada uno con dos animaciones) aparece mientras el cliente navega. Botón: **{rs['boton']}** → `{rs['enlace']}`. Ayuda: {rs['ayuda']}")
+        a("")
+        nombres_a = {"grillo": "Grillo", "mosca": "Mosca", "arana": "Araña saltarina"}
+        for k, lista_m in rs["mensajes"].items():
+            for msj in lista_m:
+                a(f"- **{nombres_a.get(k, k)}:** {msj}")
+        a("")
+    E = datos.get("envio")
+    if E:
+        a("### Guías de moscas: ¿a dónde llegó tu pedido?")
+        a(f"Al abrir la guía de una mosca solo se ven su dibujo y la pregunta **{E['pregunta']}** {E['texto']}")
+        a("")
+        for k in ("local", "foraneo"):
+            a(f"- **{E[k]['titulo']}** ({E[k]['detalle']}) → abre la guía con su video y pasos de desempaque.")
+        a(f"- Ya dentro de la guía, arriba del video: **{E.get('etiquetaCambio', E['pregunta'])}** con las dos opciones para cambiar.")
+        a("")
     a("### Avisos")
     if datos.get("avisoCuidados"):
         a(f"- **En cada ficha de mascota y bajo la lista de mascotas:** {datos['avisoCuidados']}")
@@ -231,6 +259,15 @@ def construir_md(datos):
         if g.get("video"):
             a(f"**Video:** {g['video']['titulo']} (archivo `{g['video']['_origen']}`)")
             a("")
+        E = datos.get("envio", {})
+        for k in ("local", "foraneo"):
+            if g.get("envio", {}).get(k):
+                m = g["envio"][k]
+                a(f"**{E['pregunta']} → {E[k]['titulo']}: {m['titulo']}**")
+                a(f"*Video: {m['video']['titulo']} (archivo `{m['video']['_origen']}`)*")
+                for i, x in enumerate(m["pasos"], 1):
+                    a(f"{i}. {x}")
+                a("")
         a(f"**{g.get('tituloCuidados', 'Cómo cuidar tu vaso')}**")
         for c in g["cuidados"]:
             a(f"- {c}")

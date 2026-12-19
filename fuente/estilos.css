@@ -414,6 +414,93 @@ button.hero__etiqueta:active { transform: translate(1px, 1px); box-shadow: none;
   .tarjeta__info h3 { font-size: 17px; }
   .antojito { grid-template-columns: 84px 1fr; }
 }
+/* ---------- Envío: CDMX/Edomex u otro estado ---------- */
+.envio { background: var(--miel); border: var(--linea); border-radius: var(--radio); box-shadow: var(--sombra); padding: 20px 16px; scroll-margin-top: 80px; }
+.envio > h2 { font-size: clamp(26px, 7vw, 36px); }
+.envio > p { color: var(--espresso); font-weight: 600; margin-top: 4px; }
+.envio__opciones { display: grid; gap: 12px; margin-top: 16px; }
+.envio__opcion { color: var(--espresso); text-decoration: none; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; background: #fff; border: var(--linea); border-radius: 20px; padding: 14px 14px 14px 12px; box-shadow: var(--sombra-chica); transition: transform .15s, box-shadow .15s, background .2s; animation: menuEntra .35s ease-out backwards; }
+.envio__opcion + .envio__opcion { animation-delay: .08s; }
+.envio__opcion:hover { transform: translate(-1px, -1px); box-shadow: 3px 4px 0 var(--espresso); }
+.envio__opcion:active { transform: scale(.98); background: var(--leche); }
+.envio__icono { width: 48px; height: 48px; border-radius: 14px; border: 2px solid var(--espresso); background: var(--leche); color: var(--espresso); display: grid; place-items: center; }
+.envio__icono svg { width: 28px; height: 28px; }
+.envio__opcion strong { display: block; font-family: var(--f-titulo); font-size: 21px; line-height: 1.15; }
+.envio__opcion small { display: block; font-weight: 700; color: var(--moka); font-size: 14px; margin-top: 3px; }
+.envio__flecha { width: 36px; height: 36px; border-radius: 50%; background: var(--antojito); color: #fff; border: 2px solid var(--espresso); display: grid; place-items: center; }
+.envio__flecha svg { width: 20px; height: 20px; }
+@media (max-width: 899px) {
+  .detalle__grid--eleccion { gap: 14px; }
+  .detalle__grid--eleccion .detalle__hero { display: grid; grid-template-columns: 112px 1fr; align-items: center; gap: 12px; padding: 12px 14px; }
+  .detalle__grid--eleccion .detalle__hero::before { top: -30%; left: -60%; width: 120%; }
+  .detalle__grid--eleccion .detalle__arte { width: 112px; margin: 0; }
+  .detalle__grid--eleccion .detalle__nombre { text-align: left; margin-top: 0; }
+  .detalle__grid--eleccion .detalle__nombre h1 { font-size: 27px; }
+  .detalle__grid--eleccion .detalle__nombre .gancho { font-size: 14.5px; margin-top: 4px; }
+  .detalle__grid--eleccion .detalle__chips { display: none; }
+}
+@media (min-width: 900px) {
+  .detalle__grid--eleccion { align-items: center; }
+  .detalle__grid--eleccion .envio { padding: 30px 28px; }
+}
+/* Ya elegido: interruptor arriba del desempaque para cambiar de opción */
+.envio-cambio { background: var(--miel); border: var(--linea); border-radius: 20px; box-shadow: var(--sombra-chica); padding: 10px 12px 12px; scroll-margin-top: 78px; }
+.envio-cambio small { display: block; font-weight: 800; font-size: 13px; margin-bottom: 8px; }
+.envio-cambio__opciones { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.envio-cambio a { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 44px; padding: 8px; border: 2px solid var(--espresso); border-radius: 999px; background: #fff; color: var(--espresso); font-weight: 800; font-size: 14px; line-height: 1.15; text-align: center; text-decoration: none; transition: background .2s, transform .12s; }
+.envio-cambio a svg { width: 20px; height: 20px; flex: none; }
+.envio-cambio a:active { transform: scale(.96); }
+.envio-cambio a[aria-current="page"] { background: var(--antojito); color: #fff; }
+.envio__elegido { display: grid; gap: 14px; animation: menuEntra .3s ease-out; }
+.pasos-lista { counter-reset: paso; list-style: none; padding: 0; display: grid; gap: 10px; }
+.pasos-lista li { counter-increment: paso; position: relative; padding-left: 40px; min-height: 28px; }
+.pasos-lista li::before { content: counter(paso); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--antojito); color: #fff; border: 2px solid var(--espresso); font-weight: 800; font-size: 14px; display: grid; place-items: center; }
+
+/* ---------- Invitación a reseña: el bichito ---------- */
+.bichito { position: fixed; left: 10px; right: 10px; bottom: 82px; z-index: 60; display: flex; align-items: flex-end; gap: 8px; max-width: 380px; pointer-events: none; }
+.bichito[hidden] { display: none; }
+.bichito > * { pointer-events: auto; }
+.bichito__animal { flex: none; width: 82px; height: 82px; border-radius: 50%; background: var(--miel); border: var(--linea); box-shadow: var(--sombra-chica); display: grid; place-items: center; position: relative; }
+.bichito--mosca .bichito__animal { background: #FFE9C7; }
+.bichito--arana .bichito__animal { background: #FFF1B8; }
+.bichito__animal img { width: 72px; height: 72px; animation: respira 1.8s ease-in-out .9s infinite; }
+.bichito__globo { position: relative; background: #fff; border: var(--linea); border-radius: 20px 20px 20px 6px; box-shadow: var(--sombra); padding: 10px 12px 12px; display: grid; gap: 6px; margin-bottom: 30px; opacity: 0; transform: scale(.6) translateY(10px); transform-origin: bottom left; }
+.bichito.visible .bichito__globo { animation: globo .45s cubic-bezier(.3, 1.5, .5, 1) .75s forwards; }
+.bichito__globo small { font-weight: 800; color: var(--moka); font-size: 12px; padding-right: 22px; }
+.bichito__globo p { font-weight: 700; font-size: 14.5px; line-height: 1.35; }
+.bichito__globo .btn { justify-content: center; }
+.bichito__ayuda { font-size: 11.5px; color: var(--moka); font-weight: 600; line-height: 1.3; }
+.bichito__cerrar { position: absolute; top: 6px; right: 8px; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--espresso); background: var(--leche); font: 800 16px/1 sans-serif; color: var(--espresso); cursor: pointer; display: grid; place-items: center; }
+.bichito.saliendo .bichito__globo { animation: globoSale .3s ease-in forwards; }
+.bichito.saliendo .bichito__animal { animation: sale .55s ease-in .1s forwards !important; }
+@keyframes globo { to { opacity: 1; transform: none; } }
+@keyframes globoSale { from { opacity: 1; transform: none; } to { opacity: 0; transform: scale(.6) translateY(10px); } }
+@keyframes respira { 50% { transform: translateY(-3px) scale(1.04); } }
+@keyframes sale { 30% { transform: translateY(-30px) rotate(-8deg); } 100% { transform: translate(-160px, 40px) rotate(-30deg); opacity: 0; } }
+/* grillo: tres brincos desde la orilla */
+.anim-brinco { animation: brinco .9s ease-out both; }
+@keyframes brinco { 0% { transform: translate(-150px, 0) rotate(-10deg); } 17% { transform: translate(-110px, -55px) rotate(-6deg); } 34% { transform: translate(-70px, 0) scale(1.08, .92); } 51% { transform: translate(-40px, -40px); } 68% { transform: translate(-15px, 0) scale(1.06, .94); } 84% { transform: translate(-5px, -15px); } 100% { transform: none; } }
+/* grillo: cae de arriba y rebota */
+.anim-rebote { animation: rebote .9s cubic-bezier(.3, 0, .4, 1) both; }
+@keyframes rebote { 0% { transform: translateY(-260px); } 45% { transform: translateY(0) scale(1.15, .85); } 62% { transform: translateY(-38px) scale(.95, 1.05); } 78% { transform: translateY(0) scale(1.06, .94); } 89% { transform: translateY(-10px); } 100% { transform: none; } }
+/* mosca: entra caminando y bamboleándose (no vuela) */
+.anim-camina { animation: camina .9s linear both; }
+@keyframes camina { 0% { transform: translateX(-160px) rotate(-8deg); } 20% { transform: translateX(-125px) rotate(8deg); } 40% { transform: translateX(-90px) rotate(-8deg); } 60% { transform: translateX(-55px) rotate(8deg); } 80% { transform: translateX(-20px) rotate(-5deg); } 100% { transform: none; } }
+/* mosca: se asoma desde abajo y saluda */
+.anim-asoma { animation: asoma 1s ease-out both; }
+@keyframes asoma { 0% { transform: translateY(140px); } 50% { transform: translateY(-8px); } 65% { transform: rotate(-12deg); } 80% { transform: rotate(10deg); } 100% { transform: none; } }
+/* araña: baja colgada de su hilo */
+.anim-hilo { animation: hilo 1s cubic-bezier(.25, 1.4, .5, 1) both; }
+.anim-hilo::before { content: ""; position: absolute; left: 50%; bottom: 100%; width: 2px; height: 100vh; background: rgba(42, 24, 16, .5); animation: hiloSube .6s ease-in 1.1s forwards; transform-origin: top; }
+@keyframes hilo { 0% { transform: translateY(-75vh); } 70% { transform: translateY(10px); } 85% { transform: translateY(-6px) rotate(4deg); } 100% { transform: none; } }
+@keyframes hiloSube { to { transform: scaleY(0); opacity: 0; } }
+/* araña: salto de cazadora desde la derecha */
+.anim-salto { animation: salto .8s cubic-bezier(.2, .7, .4, 1) both; }
+@keyframes salto { 0% { transform: translate(260px, 10px) scale(.7); } 55% { transform: translate(90px, -110px) scale(1.05) rotate(-15deg); } 85% { transform: translate(0, 0) scale(1.15, .85); } 100% { transform: none; } }
+.anim-suave { animation: menuEntra .4s ease-out both; }
+@media (min-width: 900px) { .bichito { left: 22px; bottom: 26px; } }
+@media (prefers-reduced-motion: reduce) { .bichito__globo { opacity: 1; transform: none; } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .aparece { opacity: 1; transform: none; }

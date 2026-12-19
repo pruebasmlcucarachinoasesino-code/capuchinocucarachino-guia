@@ -61,6 +61,7 @@
     vaso: '<path d="M6 4h12l-1.6 16H7.6L6 4Z"/><path d="M6.4 8.5h11.2"/>',
     salto: '<path d="M3 19c2-8 6-12 9-12s7 4 9 12"/><path d="m17 15 4 4 1-5"/>',
     caja: '<path d="M3 8l9-4 9 4v9l-9 4-9-4Z"/><path d="M3 8l9 4 9-4M12 12v9"/>',
+    camion: '<path d="M2 6h11v10H2zM13 9h4.5l3.5 3.5V16h-8"/><circle cx="6" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/>',
     abajo: '<path d="M5 9l7 7 7-7"/>',
     estetoscopio: '<path d="M6 3v5a4 4 0 0 0 8 0V3"/><path d="M10 12v2.5a5 5 0 0 0 10 0V13"/><circle cx="20" cy="11" r="2"/>'
   };
@@ -355,13 +356,55 @@
   }
 
   /* ---------- guía de un antojito (moscas y grillo) ---------- */
-  function pintarGuiaAntojito(id) {
+  /* Moscas: primero se elige a dónde llegó el pedido (#/guia) y luego se abre su guía (#/guia/cdmx u #/guia/otro-estado) */
+  var MODOS_ENVIO = ['local', 'foraneo'];
+  var ICO_ENVIO = { local: 'casa', foraneo: 'camion' };
+  function rutaEnvio(g, modo) { return '#/' + g.id + '/' + D.envio[modo].ruta; }
+  function modoDeRuta(g, parte) {
+    if (!g.envio || !D.envio) return '';
+    return MODOS_ENVIO.filter(function (k) { return g.envio[k] && D.envio[k].ruta === parte; })[0] || '';
+  }
+  function chipsGuia(a, g) { return [iconoAntojito(a) + ' ' + esc(g.grupo), esc(a.apodo)]; }
+
+  function pintarEleccionEnvio(id) {
+    var g = guia(id);
+    var a = antojito(g.antojito);
+    var E = D.envio;
+    $('#vista-detalle').innerHTML =
+      '<div class="contenedor vista-entra">' +
+      cabeceraGuia({ volver: '#antojitos', textoVolver: 'Todos los antojitos', estrella: false }) +
+      '<div class="detalle__grid detalle__grid--eleccion">' +
+      '<div class="detalle__lado">' + heroGuia(g, a.ilustracion, chipsGuia(a, g)) + '</div>' +
+      '<section class="envio" id="envio">' +
+      '<h2>' + esc(E.pregunta) + '</h2><p>' + esc(E.texto) + '</p>' +
+      '<div class="envio__opciones">' + MODOS_ENVIO.filter(function (k) { return g.envio[k]; }).map(function (k) {
+        return '<a class="envio__opcion" href="' + rutaEnvio(g, k) + '">' +
+          '<span class="envio__icono">' + ico(ICO_ENVIO[k]) + '</span>' +
+          '<span><strong>' + esc(E[k].titulo) + '</strong><small>' + esc(E[k].detalle) + '</small></span>' +
+          '<span class="envio__flecha">' + ico('der') + '</span></a>';
+      }).join('') + '</div></section>' +
+      '</div></div>';
+  }
+
+  function cambioEnvio(g, modo) {
+    var E = D.envio;
+    return '<nav class="envio-cambio" id="envio-cambio" aria-label="' + esc(E.pregunta) + '">' +
+      '<small>' + esc(E.etiquetaCambio || E.pregunta) + '</small>' +
+      '<div class="envio-cambio__opciones">' + MODOS_ENVIO.filter(function (k) { return g.envio[k]; }).map(function (k) {
+        var actual = k === modo;
+        return '<a href="' + rutaEnvio(g, k) + '"' + (actual ? ' aria-current="page"' : '') + '>' +
+          ico(actual ? 'check' : ICO_ENVIO[k]) + '<span>' + esc(E[k].titulo) + '</span></a>';
+      }).join('') + '</div></nav>';
+  }
+
+  function pintarGuiaAntojito(id, modo) {
     var g = guia(id);
     var a = antojito(g.antojito);
     var G = D.guiasAntojitos;
     var otra = G[(G.indexOf(g) + 1) % G.length];
     var otraA = otra !== g ? antojito(otra.antojito) : null;
     var esMosca = !g.pasos;
+    var envioContenido = g.envio && modo ? cambioEnvio(g, modo) + contenidoEnvio(g, modo) : '';
     var para = D.mascotas.map(function (m) {
       var r = (m.antojitos || []).filter(function (x) { return x.id === g.antojito; })[0];
       return r ? '<a class="para" href="#/' + m.id + '"><img src="' + URI[m.id] + '" alt="" style="background:' + m.fondo + '"><span><strong>' + esc(m.nombre) + '</strong><small>' + esc(r.para) + '</small></span></a>' : '';
@@ -376,10 +419,11 @@
       cabeceraGuia({ volver: '#antojitos', textoVolver: 'Todos los antojitos', estrella: false }) +
       '<div class="detalle__grid">' +
       '<div class="detalle__lado">' +
-      heroGuia(g, a.ilustracion, [iconoAntojito(a) + ' ' + esc(g.grupo), esc(a.apodo)]) +
+      heroGuia(g, a.ilustracion, chipsGuia(a, g)) +
       fichaGuia(g.ficha) +
       '</div>' +
       '<div class="detalle__contenido">' +
+      envioContenido +
       bloqueVideo(g.video, 'Míralo en video') +
       (esMosca ? bloque('Cómo cuidar tu vaso', 'vaso', '#BDE8A1', lista(g.cuidados)) : '') +
       bloque(g.tituloPasos || D.servir.titulo, 'mano', 'var(--miel)', pasos + '<ul class="tips-servir">' + g.manejoTips.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>') +
@@ -397,6 +441,12 @@
       (otraA ? vecino('#/' + otra.id, URI[otraA.ilustracion], otra.fondo, 'Siguiente guía →', otra.nombre, true) : '') +
       '</nav>' +
       '</div></div></div>';
+  }
+
+  function contenidoEnvio(g, modo) {
+    var m = g.envio[modo];
+    return '<div class="envio__elegido">' + bloqueVideo(m.video, 'Míralo en video') +
+      bloque(m.titulo, 'caja', '#FFD3C4', '<ol class="pasos-lista">' + m.pasos.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>') + '</div>';
   }
 
   /* ---------- confeti para el dato curioso ---------- */
@@ -421,27 +471,45 @@
   var vistaDetalle = $('#vista-detalle');
   var primeraVez = true;
 
-  function subir() {
-    var raiz = document.documentElement;
-    raiz.style.scrollBehavior = 'auto';
-    window.scrollTo(0, 0);
-    raiz.style.scrollBehavior = '';
+  /* salto inmediato (sin el desplazamiento suave de la página) */
+  function irA(y) {
+    try { window.scrollTo({ top: y, left: 0, behavior: 'instant' }); }
+    catch (e) {
+      var raiz = document.documentElement;
+      raiz.style.scrollBehavior = 'auto';
+      window.scrollTo(0, y);
+      raiz.style.scrollBehavior = '';
+    }
   }
+  function subir() { irA(0); }
+  function alturaEn(el) { var y = 0; while (el) { y += el.offsetTop; el = el.offsetParent; } return y; }
   function ruta() {
     var h = decodeURIComponent(location.hash || '');
     if (h.indexOf('#/') === 0) {
-      var id = h.slice(2);
+      var partes = h.slice(2).split('/');
+      var id = partes[0];
+      var g = guia(id);
       if (mascota(id)) { mostrarDetalle(mascota(id).nombre, function () { pintarMascota(id); }); return; }
-      if (guia(id)) { mostrarDetalle(guia(id).nombre, function () { pintarGuiaAntojito(id); }); return; }
+      if (g && g.envio) {
+        var modo = modoDeRuta(g, partes[1]);
+        if (!modo) { mostrarDetalle(g.nombre, function () { pintarEleccionEnvio(id); }); return; }
+        mostrarDetalle(g.nombre + ' · ' + D.envio[modo].titulo, function () { pintarGuiaAntojito(id, modo); }, '#envio-cambio');
+        return;
+      }
+      if (g) { mostrarDetalle(g.nombre, function () { pintarGuiaAntojito(id); }); return; }
     }
     mostrarInicio(h);
   }
-  function mostrarDetalle(nombre, pintar) {
+  /* ancla: en celular (una sola columna) se baja directo a esa parte, por ejemplo al desempaque elegido */
+  function mostrarDetalle(nombre, pintar, ancla) {
     pintar();
     vistaInicio.hidden = true;
     vistaDetalle.hidden = false;
     document.title = nombre + ' · CAPUCHINOCUCARACHINO';
     subir();
+    var destino = ancla && window.matchMedia('(max-width: 899px)').matches ? $(ancla) : null;
+    var barra = $('.barra');
+    if (destino) irA(alturaEn(destino) - (barra ? barra.offsetHeight : 0) - 10);
     revisarFlotante();
   }
   function mostrarInicio(h) {
@@ -533,6 +601,63 @@
     pendiente = true;
     requestAnimationFrame(function () { pendiente = false; revisarFlotante(); });
   }, { passive: true });
+
+  /* ---------- invitación a dejar reseña (grillo, mosca y araña saltarina se turnan) ---------- */
+  var R = D.resenas;
+  var bichito = $('#bichito');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ANIMALES = [
+    { id: 'grillo', img: 'grillo', nombre: 'Grillo', entradas: ['brinco', 'rebote'] },
+    { id: 'mosca', img: 'mosca-melanogaster', nombre: 'Mosca', entradas: ['camina', 'asoma'] },
+    { id: 'arana', img: 'arana-saltarina', nombre: 'Araña saltarina', entradas: ['hilo', 'salto'] }
+  ];
+  var ultimo = -1, timerBichito, timerSalida;
+  function azar(lista) { return lista[Math.floor(Math.random() * lista.length)]; }
+  function programarBichito(seg) {
+    clearTimeout(timerBichito);
+    timerBichito = setTimeout(mostrarBichito, seg * 1000);
+  }
+  function mostrarBichito() {
+    if (!R || document.hidden || Date.now() < almacen.get('resenaHasta', 0)) { programarBichito(30); return; }
+    var k; do { k = Math.floor(Math.random() * ANIMALES.length); } while (k === ultimo);
+    ultimo = k;
+    var a = ANIMALES[k];
+    var entrada = reduce ? 'suave' : azar(a.entradas);
+    bichito.className = 'bichito bichito--' + a.id;
+    bichito.innerHTML =
+      '<div class="bichito__animal anim-' + entrada + '"><img src="' + URI[a.img] + '" alt=""></div>' +
+      '<div class="bichito__globo" role="status">' +
+      '<button class="bichito__cerrar" data-accion="bichito-cerrar" aria-label="Cerrar invitación">×</button>' +
+      '<small>' + esc(a.nombre) + ' dice:</small>' +
+      '<p>' + esc(azar(R.mensajes[a.id])) + '</p>' +
+      '<a class="btn btn--antojito btn--chico" href="' + esc(R.enlace) + '" target="_blank" rel="noopener" data-accion="bichito-resena">⭐ ' + esc(R.boton) + '</a>' +
+      '<span class="bichito__ayuda">' + esc(R.ayuda) + '</span></div>';
+    bichito.hidden = false;
+    void bichito.offsetWidth;
+    bichito.classList.add('visible');
+    clearTimeout(timerSalida);
+    timerSalida = setTimeout(function () { ocultarBichito(45 + Math.random() * 30); }, 14000);
+  }
+  function ocultarBichito(proxima) {
+    clearTimeout(timerSalida);
+    if (bichito.hidden) { programarBichito(proxima); return; }
+    bichito.classList.remove('visible');
+    bichito.classList.add('saliendo');
+    setTimeout(function () { bichito.hidden = true; bichito.className = 'bichito'; bichito.innerHTML = ''; }, 650);
+    programarBichito(proxima);
+  }
+  bichito.addEventListener('mouseenter', function () { clearTimeout(timerSalida); });
+  bichito.addEventListener('mouseleave', function () { timerSalida = setTimeout(function () { ocultarBichito(45 + Math.random() * 30); }, 6000); });
+  bichito.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-accion]');
+    if (!b) return;
+    if (b.getAttribute('data-accion') === 'bichito-cerrar') ocultarBichito(120);
+    if (b.getAttribute('data-accion') === 'bichito-resena') {
+      almacen.set('resenaHasta', Date.now() + 3 * 24 * 3600 * 1000);
+      ocultarBichito(60);
+    }
+  });
+  if (R) programarBichito(12);
 
   /* ---------- arranque ---------- */
   pintarFijos();
